@@ -16,6 +16,9 @@ return [
     'id' => 'email-log',
     'class' => humhub\modules\emailLog\Module::class,
     'namespace' => 'humhub\modules\emailLog',
+    'urlManagerRules' => [
+        ['pattern' => 'api/v2/email-log/log', 'route' => 'email-log/api/log/index', 'verb' => ['GET', 'HEAD']],
+    ],
     'events' => [
         [
             'class' => BaseMailer::class,

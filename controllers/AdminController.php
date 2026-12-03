@@ -12,7 +12,6 @@ namespace humhub\modules\emailLog\controllers;
 use humhub\components\access\ControllerAccess;
 use humhub\modules\admin\components\Controller;
 use humhub\modules\emailLog\models\EmailLog;
-use humhub\modules\emailLog\models\EmailLogSearch;
 use Yii;
 use yii\web\NotFoundHttpException;
 
@@ -32,14 +31,7 @@ class AdminController extends Controller
      */
     public function actionIndex()
     {
-        $searchModel = new EmailLogSearch();
-        $dataProvider = $searchModel->search(Yii::$app->request->get());
-
-        return $this->render('index', [
-            'searchModel' => $searchModel,
-            'dataProvider' => $dataProvider,
-            'statusCounts' => $searchModel->getStatusCounts(),
-        ]);
+        return $this->render('index');
     }
 
     /**

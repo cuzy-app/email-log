@@ -13,7 +13,7 @@ use humhub\helpers\ControllerHelper;
 use humhub\modules\admin\widgets\AdminMenu;
 use humhub\modules\emailLog\components\EmailLogger;
 use humhub\modules\emailLog\models\EmailLog;
-use humhub\modules\ui\menu\MenuLink;
+use humhub\widgets\menu\MenuLink;
 use Throwable;
 use Yii;
 use yii\helpers\Url;

@@ -17,6 +17,13 @@ use Yii;
 
 class EmailLogPurgeTest extends HumHubDbTestCase
 {
+    protected function setUp(): void
+    {
+        parent::setUp();
+        // The test database is not reset for this table, and every email sent by other tests is logged in it
+        EmailLog::deleteAll();
+    }
+
     private function insertLogs(array $createdAtList): void
     {
         $rows = [];

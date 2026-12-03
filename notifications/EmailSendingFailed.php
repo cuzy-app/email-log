@@ -9,73 +9,68 @@
 
 namespace humhub\modules\emailLog\notifications;
 
+use humhub\modules\admin\permissions\ManageSettings;
 use humhub\modules\emailLog\models\EmailLog;
-use humhub\modules\emailLog\Module;
 use humhub\modules\notification\components\BaseNotification;
-use humhub\modules\ui\icon\widgets\Icon;
+use humhub\modules\notification\components\MessageParam;
+use humhub\modules\notification\components\NotificationCategory;
+use humhub\modules\notification\components\NotificationPriority;
 use Yii;
-use yii\helpers\Html;
 use yii\helpers\Url;
 
 /**
- * Sent to system administrators when an email cannot be sent
+ * Sent to system administrators when an email cannot be sent. Payload: `email`, `subject`.
  *
- * @property EmailLog $source
+ * Without source: the daily purge deletes the logs, and the notification links to the list of failed emails anyway.
  */
 class EmailSendingFailed extends BaseNotification
 {
     /**
-     * @inheritdoc
+     * The id of 1.19, so that the users' settings are kept
      */
-    public $moduleId = 'email-log';
-
-    /**
-     * @inheritdoc
-     */
-    public $requireOriginator = false;
-
-    /**
-     * @inheritdoc
-     */
-    public function category()
+    public static function category(): NotificationCategory
     {
-        return new EmailLogNotificationCategory();
+        return new NotificationCategory(
+            'email-log',
+            Yii::t('EmailLogModule.notification', 'Email sending errors'),
+            Yii::t('EmailLogModule.notification', 'Receive notifications when an email cannot be sent.'),
+            priority: NotificationPriority::High,
+            icon: 'ti-mail-off',
+            permissions: [ManageSettings::class],
+        );
     }
 
     /**
-     * @inheritdoc
+     * Tells the recipients that the email of the log could not be sent
      */
-    public function getUrl()
+    public static function notify(mixed $recipients, EmailLog $log): void
     {
-        return Url::to(['/email-log/admin/index', 'EmailLogSearch' => ['status' => EmailLog::STATUS_FAILED]], true);
-    }
-
-    /**
-     * @inheritdoc
-     */
-    public function html()
-    {
-        return
-            Html::tag('div', Icon::get(Module::getInstance()->icon)->size(Icon::SIZE_2x), ['class' => 'rounded float-start', 'style' => 'margin-right: 10px'])
-            . $this->getWebAndMailSubject(true);
-    }
-
-    /**
-     * @inheritdoc
-     */
-    public function getMailSubject()
-    {
-        return $this->getWebAndMailSubject();
-    }
-
-    public function getWebAndMailSubject(bool $html = false): string
-    {
-        $email = $this->source instanceof EmailLog ? $this->source->email : '';
-        $subject = $this->source instanceof EmailLog ? (string)$this->source->subject : '';
-
-        return Yii::t('EmailLogModule.notification', 'The email "{subject}" could not be sent to {email}.', [
-            'subject' => $html ? Html::tag('strong', Html::encode($subject)) : $subject,
-            'email' => $html ? Html::tag('strong', Html::encode($email)) : $email,
+        static::send($recipients, payload: [
+            'email' => (string)$log->email,
+            'subject' => (string)$log->subject,
         ]);
+    }
+
+    public function getUrl(bool $scheme = false): ?string
+    {
+        return Url::to(['/email-log/admin/index', 'status' => EmailLog::STATUS_FAILED], $scheme);
+    }
+
+    protected function getMessage(array $params): string
+    {
+        return Yii::t('EmailLogModule.notification', 'The email "{subject}" could not be sent to {email}.', $params);
+    }
+
+    protected function getMessageParams(): array
+    {
+        return [
+            'subject' => MessageParam::emphasis((string)($this->payload['subject'] ?? '')),
+            'email' => MessageParam::emphasis((string)($this->payload['email'] ?? '')),
+        ];
+    }
+
+    protected function getRedactedMessage(array $params): ?string
+    {
+        return Yii::t('EmailLogModule.notification', 'An email could not be sent.');
     }
 }

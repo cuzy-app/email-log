@@ -1,6 +1,15 @@
 Changelog
 =========
 
+2.0.0 (Unreleased)
+------------------
+- Chg: Requires HumHub 1.20
+- Chg: The "Email sending errors" notification uses the notification system of HumHub 1.20 (the users' settings are kept); it is shown to the users who can manage the settings, and the web notifications can now be switched off too
+- Enh: Content card for the configuration
+- Chg: The log list is a HumHub 1.20 data table, loaded from the new endpoint `api/v2/email-log/log`: search (email address, subject, user name or ID), status and period filters (a "From" / "To" date range, either end open; the per-status counter buttons are gone), sorting, paging, the error message as an optional column, the email details in the row menu; the filters are kept in the page URL (date range filter: humhub/humhub#8834)
+- Enh: Tabler icons
+- Fix: The "Email sending errors" notification class no longer depends on the logged-in user (it could be missing when the notification was delivered by a background job)
+
 1.0.1 (Unreleased)
 ------------------
 - Enh: The daily purge deletes the expired logs in chunks of 5,000 rows, so that a large purge does not lock the table while emails are being logged

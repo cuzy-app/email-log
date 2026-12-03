@@ -24,7 +24,7 @@ $resendButton = '';
 if ($model->hasContent()) {
     $resendButton = Button::primary(Yii::t('EmailLogModule.admin', 'Resend'))
         ->action('client.post', ['resend', 'id' => $model->id])
-        ->icon('paper-plane')
+        ->icon('send')
         ->confirm(
             Yii::t('EmailLogModule.admin', 'Resend this email?'),
             $model->isRedacted()

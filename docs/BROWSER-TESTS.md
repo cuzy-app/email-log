@@ -164,15 +164,22 @@ do not block the tests.
 **T1. Searching the log** [quick] — as `ADMIN`, Administration > Email Log (`HUMHUB/email-log/admin/index`)
 - Covers: a search for an email address (or its beginning) now uses the index on the email column; other searches
   still look at the subject, the username and the name.
-- Display: the list and the status counters display, with no console error.
+- Display (high risk: Vue `DataTable` island, `api/v2/email-log/log`): the table shows under the title "Email logs"
+  with a settings icon button in its header; each row has the recipient (with "(CC)" / "(BCC)") and the subject under
+  it, the user, a coloured status chip and the date; no console error. At 390 px the columns fold into the row
+  details, no horizontal scroll. Dark mode follows.
 - Interaction: search `TEST1`'s full email: only the emails sent to it are listed. Search the beginning of it
   (`test1.`): the same emails are listed. Search a word of a subject (no `@`): the emails with that subject are listed.
   Search `TEST1`'s last name: their emails are listed.
-- Display: the status counters above the list match the number of rows of each status in the filtered list.
+- Interaction: the Status filter and the Period filter (a From and a To date, either one left empty for an open end) narrow
+  the list and appear in the page URL; reloading the page keeps them; clicking a status chip sets the Status filter;
+  sorting by recipient, status and date works; the columns chooser offers the "Error" column.
+- Link: `HUMHUB/email-log/admin/index?status=failed` (the link of the "Email sending errors" notification) opens the
+  table filtered on the failed emails.
 - Note: a search containing `@` now matches the beginning of the address only: searching `@passinbox.com` alone lists
   nothing. Report it as a question, not a bug.
 
-**T2. Email detail** — as `ADMIN`, one email of the list
+**T2. Email detail** — as `ADMIN`, one email of the list, "View" in the row's ⋮ menu
 - Display: the HTML and plain-text versions open and display correctly.
 
 **T3. Configuration** [quick] — as `ADMIN`, Administration > Modules > Email Log > Configure (`HUMHUB/email-log/config`)

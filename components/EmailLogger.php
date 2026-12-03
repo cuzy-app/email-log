@@ -183,9 +183,7 @@ class EmailLogger
 
         $adminGroup = Group::getAdminGroup();
         if ($adminGroup !== null) {
-            EmailSendingFailed::instance()
-                ->about($logs[0])
-                ->sendBulk($adminGroup->getUsers()->active());
+            EmailSendingFailed::notify($adminGroup->getUsers()->active(), $logs[0]);
         }
     }
 

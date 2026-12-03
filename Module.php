@@ -10,7 +10,6 @@
 namespace humhub\modules\emailLog;
 
 use humhub\modules\emailLog\models\Configuration;
-use humhub\modules\emailLog\notifications\EmailSendingFailed;
 use Yii;
 use yii\helpers\Url;
 use yii\web\NotFoundHttpException;
@@ -19,14 +18,13 @@ use yii\web\NotFoundHttpException;
  *
  * @property-read string $configUrl
  * @property-read Configuration $configuration
- * @property-read string[] $notifications
  */
 class Module extends \humhub\components\Module
 {
     /**
      * @var string defines the icon
      */
-    public $icon = 'envelope';
+    public $icon = 'mail';
 
     private ?Configuration $_configuration = null;
 
@@ -74,18 +72,5 @@ class Module extends \humhub\components\Module
     public function getDescription()
     {
         return Yii::t('EmailLogModule.base', 'Logs all emails sent by HumHub (recipient, subject, content, status and error), with a searchable administration list, failure alerts and auto-purge.');
-    }
-
-    /**
-     * @inheridoc
-     */
-    public function getNotifications()
-    {
-        if (Yii::$app->user->isAdmin()) {
-            return [
-                EmailSendingFailed::class,
-            ];
-        }
-        return [];
     }
 }
