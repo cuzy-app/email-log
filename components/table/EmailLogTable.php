@@ -42,7 +42,7 @@ class EmailLogTable extends DataTable
         return [
             new ColumnDefinition('email', ColumnDefinition::TYPE_MAIN, Yii::t('EmailLogModule.base', 'Email'), sort: 'email', sortOrder: 100),
             new ColumnDefinition('user', ColumnDefinition::TYPE_TEXT, Yii::t('EmailLogModule.base', 'User'), priority: 3, sortOrder: 200),
-            new ColumnDefinition('status', ColumnDefinition::TYPE_CHIP, Yii::t('EmailLogModule.base', 'Status'), priority: 1, sort: 'status', filter: 'status', sortOrder: 300, narrow: true),
+            new ColumnDefinition('status', ColumnDefinition::TYPE_BADGE, Yii::t('EmailLogModule.base', 'Status'), priority: 1, sort: 'status', filter: 'status', sortOrder: 300, narrow: true),
             new ColumnDefinition('error', ColumnDefinition::TYPE_TEXT, Yii::t('EmailLogModule.base', 'Error'), priority: 4, sortOrder: 400, visible: false),
             new ColumnDefinition('createdAt', ColumnDefinition::TYPE_DATE, Yii::t('EmailLogModule.base', 'Date'), priority: 2, sort: 'createdAt', sortOrder: 500),
         ];
