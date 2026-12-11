@@ -70,7 +70,7 @@ if ($model->text_body) {
         <td>
             <?= Html::encode($model->email) ?>
             <?php if ($model->recipient_type !== EmailLog::RECIPIENT_TYPE_TO): ?>
-                <?= Badge::light(strtoupper($model->recipient_type)) ?>
+                <?= Badge::neutral(strtoupper($model->recipient_type)) ?>
             <?php endif; ?>
         </td>
     </tr>
@@ -82,7 +82,7 @@ if ($model->text_body) {
     <?php endif; ?>
     <tr>
         <th><?= $model->getAttributeLabel('status') ?></th>
-        <td><?= Badge::instance($model->getStatusLabel(), EmailLog::getStatusColors()[$model->status] ?? 'light') ?></td>
+        <td><?= Badge::instance($model->getStatusLabel(), EmailLog::getStatusColors()[$model->status] ?? 'neutral') ?></td>
     </tr>
     <?php if ($model->error): ?>
         <tr>

@@ -149,8 +149,8 @@ class EmailLog extends ActiveRecord
         return [
             self::STATUS_SUCCESS => 'success',
             self::STATUS_FAILED => 'danger',
-            self::STATUS_SUPPRESSED => 'secondary',
-            self::STATUS_CANCELLED => 'secondary',
+            self::STATUS_SUPPRESSED => 'neutral',
+            self::STATUS_CANCELLED => 'neutral',
         ];
     }
 
