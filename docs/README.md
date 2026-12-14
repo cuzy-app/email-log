@@ -31,7 +31,7 @@ https://github.com/cuzy-app/email-log
 
 ## Licence
 
-[GNU AGPL](https://github.com/cuzy-app/clean-theme/blob/master/docs/LICENCE.md)
+[GNU AGPL](https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md)
 
 ## Hosting
 
