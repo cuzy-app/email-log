@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonymeiddiedig (defnyddiwr wedi\'i ddileu)',
   'Cancelled' => 'Wedi\'i ganslo',
   'Date' => 'Dyddiad',
   'Email Log' => 'Log E-bost',

@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'Anonymized (deleted user)' => '',
     'Cancelled' => '',
     'Date' => '',
     'Email Log' => '',

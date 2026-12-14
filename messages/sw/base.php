@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Imefichwa (mtumiaji aliyefutwa)',
   'Cancelled' => 'Imeghairiwa',
   'Date' => 'Tarehe',
   'Email Log' => 'Kumbukumbu ya Barua Pepe',

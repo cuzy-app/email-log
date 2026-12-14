@@ -2,7 +2,7 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
@@ -42,6 +42,7 @@ if ($model->html_body) {
             'srcdoc' => $model->html_body,
             'sandbox' => '',
             'referrerpolicy' => 'no-referrer',
+            'title' => Yii::t('EmailLogModule.admin', 'HTML content of the email'),
             'style' => 'width: 100%; height: 60vh; border: 1px solid var(--bs-border-color);',
         ]),
     ];
@@ -62,13 +63,17 @@ if ($model->text_body) {
 
 <table class="table table-sm">
     <tr>
-        <th><?= $model->getAttributeLabel('created_at') ?></th>
+        <th scope="row"><?= $model->getAttributeLabel('created_at') ?></th>
         <td><?= Yii::$app->formatter->asDatetime($model->created_at) ?></td>
     </tr>
     <tr>
-        <th><?= $model->getAttributeLabel('email') ?></th>
+        <th scope="row"><?= $model->getAttributeLabel('email') ?></th>
         <td>
-            <?= Html::encode($model->email) ?>
+            <?php if ($model->isAnonymized()): ?>
+                <em class="text-body-secondary"><?= Yii::t('EmailLogModule.base', 'Anonymized (deleted user)') ?></em>
+            <?php else: ?>
+                <?= Html::encode($model->email) ?>
+            <?php endif; ?>
             <?php if ($model->recipient_type !== EmailLog::RECIPIENT_TYPE_TO): ?>
                 <?= Badge::light(strtoupper($model->recipient_type)) ?>
             <?php endif; ?>
@@ -76,17 +81,17 @@ if ($model->text_body) {
     </tr>
     <?php if ($model->user): ?>
         <tr>
-            <th><?= $model->getAttributeLabel('user_id') ?></th>
+            <th scope="row"><?= $model->getAttributeLabel('user_id') ?></th>
             <td><?= Html::containerLink($model->user) ?></td>
         </tr>
     <?php endif; ?>
     <tr>
-        <th><?= $model->getAttributeLabel('status') ?></th>
+        <th scope="row"><?= $model->getAttributeLabel('status') ?></th>
         <td><?= Badge::instance($model->getStatusLabel(), EmailLog::getStatusColors()[$model->status] ?? 'light') ?></td>
     </tr>
     <?php if ($model->error): ?>
         <tr>
-            <th><?= $model->getAttributeLabel('error') ?></th>
+            <th scope="row"><?= $model->getAttributeLabel('error') ?></th>
             <td><pre style="white-space: pre-wrap;"><?= Html::encode($model->error) ?></pre></td>
         </tr>
     <?php endif; ?>

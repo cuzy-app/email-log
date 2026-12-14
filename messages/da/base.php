@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonymiseret (slettet bruger)',
   'Cancelled' => 'Annulleret',
   'Date' => 'Dato',
   'Email Log' => 'E-mail-log',

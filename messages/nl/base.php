@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Geanonimiseerd (verwijderde gebruiker)',
   'Cancelled' => 'Geannuleerd',
   'Date' => 'Datum',
   'Email Log' => 'E-maillogboek',
@@ -12,7 +13,7 @@ return [
   'Logs all emails sent by HumHub (recipient, subject, content, status and error), with a searchable administration list, failure alerts and auto-purge.' => 'Registreert alle e-mails die door HumHub worden verzonden (ontvanger, onderwerp, inhoud, status en foutmelding), met een doorzoekbare beheerderslijst, foutmeldingen en automatische verwijdering.',
   'Plain text content' => 'Platte tekstinhoud',
   'Recipient type' => 'Type ontvanger',
-  'Search' => 'Zoekopdracht',
+  'Search' => 'Zoeken',
   'Status' => 'Status',
   'Subject' => 'Onderwerp',
   'Success' => 'Succes',
@@ -20,7 +21,7 @@ return [
   'The email could not be resent. See the log for details.' => 'De e-mail kon niet opnieuw worden verzonden. Zie het logboek voor meer informatie.',
   'The email has been resent.' => 'De e-mail is opnieuw verzonden.',
   'This email cannot be resent as its content has not been stored.' => 'Deze e-mail kan niet opnieuw worden verzonden omdat de inhoud ervan niet is opgeslagen.',
-  'To' => 'Naar',
+  'To' => 'Tot',
   'Unknown error (see the HumHub logs)' => 'Onbekende fout (zie de HumHub-logboeken)',
   'User' => 'Gebruiker',
 ];

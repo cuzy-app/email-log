@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonimize (itilizatè efase)',
   'Cancelled' => 'Anile',
   'Date' => 'Dat',
   'Email Log' => 'Jounal Imèl',

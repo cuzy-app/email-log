@@ -3,7 +3,7 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
@@ -85,5 +85,23 @@ class EmailLogSearchTest extends HumHubDbTestCase
 
         [, $emails] = $this->search('User2');
         $this->assertSame(['mary@example.com'], $emails, 'Matched by username');
+    }
+
+    public function testWildcardsInAnEmailTermAreMatchedLiterally(): void
+    {
+        Yii::$app->db->createCommand()->batchInsert(
+            'email_log',
+            ['created_at', 'email', 'recipient_type', 'subject', 'status'],
+            [
+                [date('Y-m-d H:i:s'), 'john_doe@example.com', EmailLog::RECIPIENT_TYPE_TO, 'Hello', EmailLog::STATUS_SUCCESS],
+                [date('Y-m-d H:i:s'), 'johnxdoe@example.com', EmailLog::RECIPIENT_TYPE_TO, 'Hello', EmailLog::STATUS_SUCCESS],
+            ],
+        )->execute();
+
+        [, $emails] = $this->search('john_doe@');
+        $this->assertSame(['john_doe@example.com'], $emails);
+
+        [, $emails] = $this->search('j%@');
+        $this->assertSame([], $emails);
     }
 }

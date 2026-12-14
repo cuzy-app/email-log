@@ -3,7 +3,7 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
@@ -121,7 +121,9 @@ class EmailLogSearch extends Model
             if (self::looksLikeEmail($freeText)) {
                 // An email address (or its beginning): prefix match on the indexed email column only,
                 // without the user/profile join
-                $query->andWhere(['like', 'email_log.email', $freeText . '%', false]);
+                // Escaped by hand, as the `%` suffix must stay a wildcard (`_` is common in email addresses)
+                $escaped = strtr($freeText, ['%' => '\%', '_' => '\_', '\\' => '\\\\']);
+                $query->andWhere(['like', 'email_log.email', $escaped . '%', false]);
                 return;
             }
 

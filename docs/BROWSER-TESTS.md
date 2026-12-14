@@ -1,6 +1,6 @@
 # Browser tests
 
-The Codeception suites (`tests/`, see [DEVELOPER.md](DEVELOPER.md)) check the PHP side: the core API, the events,
+The Codeception suites (`tests/`) check the PHP side: the core API, the events,
 the overridden views and the server-side rendering. They cannot check what happens in the browser: layout and CSS,
 JavaScript behavior, responsive display, the emails as shown in a real webmail. This file is a prompt for an AI
 agent that drives a browser, covering exactly that. Run it on a test instance **after every HumHub core upgrade**,
@@ -83,8 +83,11 @@ asks for it.
 - `HUMHUB` = the HumHub test instance currently open in the browser. You should already be logged in there with an administrator account.
 - Test users. Each constant is a test user, identified by its email.
 
-  - `ADMIN` = `cuzyapp@proton.me`, member of the "Administrator" group
-  - `TEST1` = `test1.oven017@passinbox.com`, standard user
+  - `ADMIN` = the email of an account in the "Administrator" group
+  - `TEST1` = the email of a standard user
+
+  Before starting, ask the user for these emails (they are not written here, as this file is published with the
+  module).
 
 ### Setup: test accounts
 
@@ -169,17 +172,33 @@ do not block the tests.
   (`test1.`): the same emails are listed. Search a word of a subject (no `@`): the emails with that subject are listed.
   Search `TEST1`'s last name: their emails are listed.
 - Display: the status counters above the list match the number of rows of each status in the filtered list.
-- Note: a search containing `@` now matches the beginning of the address only: searching `@passinbox.com` alone lists
+- Note: a search containing `@` now matches the beginning of the address only: searching `@` followed by the domain of `TEST1`'s email alone lists
   nothing. Report it as a question, not a bug.
 
 **T2. Email detail** — as `ADMIN`, one email of the list
 - Display: the HTML and plain-text versions open and display correctly.
 
-**T3. Configuration** [quick] — as `ADMIN`, Administration > Modules > Email Log > Configure (`HUMHUB/email-log/config`)
+**T3. Accessibility of the list** [quick] — as `ADMIN`, `HUMHUB/email-log/admin/index`
+- Covers: the filters have labels, the active status filter is announced, the HTML preview has a title.
+- Interaction: with the keyboard only (Tab, Enter, arrows), use the status buttons, the search field and its button, the
+  status select and the two date fields, then open an email with its eye button and close the dialog.
+- Display: the date fields show their visible "From" and "To" labels; the search field, its button and the status
+  select have an accessible name (DevTools > Accessibility); the active status button has `aria-current="true"`; the
+  preview frame of the HTML tab has a title.
+
+**T4. Configuration** [quick] — as `ADMIN`, Administration > Modules > Email Log > Configure (`HUMHUB/email-log/config`)
 - Display: the page opens and every field is displayed correctly, with its hint.
 - Data: saving shows the success message and the new values are kept after a reload. Restore the original values.
 
-**T4. Purge** (human only: needs the daily cron)
+**T5. Anonymization of a deleted user's logs** — as `ADMIN`
+- Covers: when a user is deleted, their logs are kept but anonymized.
+- Setup: create a user `[TEST] Anonymized` (an email at a domain you control, or `anonymized@example.org`, which
+  HumHub sends to like any other address) and note it as created by you. Its welcome or password email is logged.
+- Data: delete the user (Administration > Users > gear button > "Delete"). In the email log, its emails are still
+  listed with the same date, subject and status, the address shows "Anonymized (deleted user)", no user is linked,
+  and the detail says the content has not been stored. Searching its former address lists nothing.
+
+**T6. Purge** (human only: needs the daily cron)
 - Covers: the daily purge now deletes the expired logs in chunks.
 - Data: after the daily cron, no log older than the configured retention is left, and emails sent during the purge
   are still logged.

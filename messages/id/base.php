@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Dianonimkan (pengguna dihapus)',
   'Cancelled' => 'Dibatalkan',
   'Date' => 'Tanggal',
   'Email Log' => 'Catatan Email',

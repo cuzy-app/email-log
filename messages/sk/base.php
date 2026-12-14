@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonymizovaný (vymazaný používateľ)',
   'Cancelled' => 'Zrušené',
   'Date' => 'Dátum',
   'Email Log' => 'Denník e-mailov',

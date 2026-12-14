@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => '익명 처리됨 (삭제된 사용자)',
   'Cancelled' => '취소',
   'Date' => '날짜',
   'Email Log' => '이메일 로그',

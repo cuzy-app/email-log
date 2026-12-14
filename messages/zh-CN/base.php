@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => '匿名化（已删除用户）',
   'Cancelled' => '取消',
   'Date' => '日期',
   'Email Log' => '电子邮件日志',

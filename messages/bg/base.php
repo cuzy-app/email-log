@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Анонимен (изтрит потребител)',
   'Cancelled' => 'Отменено',
   'Date' => 'Дата',
   'Email Log' => 'Дневник на имейли',

@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonimlashtirilgan (o\'chirilgan foydalanuvchi)',
   'Cancelled' => 'Bekor qilindi',
   'Date' => 'Sana',
   'Email Log' => 'Elektron pochta jurnali',

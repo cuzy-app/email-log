@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonimizado (utilizador eliminado)',
   'Cancelled' => 'Cancelado',
   'Date' => 'Data',
   'Email Log' => 'Registro de e-mails',
@@ -20,7 +21,7 @@ return [
   'The email could not be resent. See the log for details.' => 'Não foi possível reenviar o e-mail. Consulte o registro para obter detalhes.',
   'The email has been resent.' => 'O e-mail foi reenviado.',
   'This email cannot be resent as its content has not been stored.' => 'Este e-mail não pode ser reenviado, pois seu conteúdo não foi armazenado.',
-  'To' => 'Para',
+  'To' => 'Até',
   'Unknown error (see the HumHub logs)' => 'Erro desconhecido (consulte os registros do HumHub)',
   'User' => 'Usuário',
 ];

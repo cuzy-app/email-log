@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'אנונימיזציה (משתמש נמחק)',
   'Cancelled' => 'בּוּטלָה',
   'Date' => 'תַאֲרִיך',
   'Email Log' => 'יומן דוא"ל',

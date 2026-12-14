@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonimizuotas (ištrintas naudotojas)',
   'Cancelled' => 'Atšaukta',
   'Date' => 'Data',
   'Email Log' => 'El. pašto žurnalas',
