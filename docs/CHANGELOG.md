@@ -1,8 +1,8 @@
 Changelog
 =========
 
-1.1.0 (Unreleased)
-------------------
+1.1.0 (December 16, 2026)
+-------------------------
 - Enh: When a user is deleted, their logs are anonymized: the address and the content are removed, the date, subject and status are kept
 - Enh: Faster search by email address, and the purge of old logs no longer slows down the sending of emails
 - Enh: Accessibility of the filters of the email log and of the email preview
