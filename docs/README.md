@@ -7,9 +7,9 @@ Logs all emails sent by HumHub (recipient, subject, content, status and error), 
 - **Log of every email:** each email sent by HumHub is logged, one row per recipient (To, Cc and Bcc), with the date, the recipient user if registered, the address, the subject, the content, the status and the error message.
 - **Clear statuses:** success, failed, suppressed (demo addresses ignored by HumHub) and cancelled (sending stopped by another module).
 - **Searchable list:** an administration list for system administrators only, with free text search, status and date filters, and counters per status.
-- **Preview and resend:** open the HTML and plain text versions of an email and send it again.
+- **Preview and resend (development and testing):** when email content storage is enabled in the file configuration, open the HTML and plain text versions of an email and send it again.
 - **Failure alerts:** an error in the HumHub log with the recipient and the subject, and a notification to the system administrators when an email cannot be sent (at most once per hour).
-- **Privacy by default:** choose which content is stored (full, plain text only, or none, the default), security tokens such as password recovery or registration links are hidden before storage, and logs are deleted after a configurable period (30 days by default).
+- **Privacy by default:** no email content is stored (developers can enable it in the file configuration for testing), security tokens such as password recovery or registration links are hidden before storage, and logs are deleted after a configurable period (30 days by default).
 
 With [the "Analytics" module](https://marketplace.humhub.com/module/analytics/description), you also get statistics about the emails sent: a chart of emails sent and emails that could not be sent, per day, and the total numbers.
 

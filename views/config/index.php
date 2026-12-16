@@ -55,9 +55,6 @@ $module = Module::getInstance();
         <?= $form->field($model, 'logErrors')->checkbox() ?>
         <?= $form->field($model, 'notifyAdmins')->checkbox() ?>
         <?= $form->field($model, 'showInAdminMenu')->checkbox() ?>
-        <?= $form->field($model, 'contentStorage')->dropDownList(Configuration::getContentStorageOptions()) ?>
-        <?= $form->field($model, 'redactTokens')->checkbox() ?>
-        <?= $form->field($model, 'redactedUrlParameters')->textInput() ?>
         <?= Button::save()->submit() ?>
         <?php ActiveForm::end(); ?>
     </div>

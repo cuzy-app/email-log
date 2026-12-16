@@ -11,7 +11,6 @@ namespace tests\codeception\unit\modules\emailLog;
 
 use humhub\components\mail\Mailer;
 use humhub\modules\emailLog\components\EmailLogger;
-use humhub\modules\emailLog\models\Configuration;
 use humhub\modules\emailLog\models\EmailLog;
 use humhub\modules\emailLog\Module;
 use humhub\modules\emailLog\notifications\EmailSendingFailed;
@@ -32,7 +31,7 @@ class EmailLoggerTest extends HumHubDbTestCase
         parent::setUp();
 
         $module = Module::getInstance();
-        $module->settings->set('contentStorage', Configuration::CONTENT_STORAGE_FULL);
+        $module->contentStorage = Module::CONTENT_STORAGE_FULL;
         $module->settings->set('lastAdminNotificationTime', 0);
         $this->resetConfiguration();
     }
@@ -104,15 +103,13 @@ class EmailLoggerTest extends HumHubDbTestCase
 
     public function testContentStorageSetting(): void
     {
-        Module::getInstance()->settings->set('contentStorage', Configuration::CONTENT_STORAGE_TEXT);
-        $this->resetConfiguration();
+        Module::getInstance()->contentStorage = Module::CONTENT_STORAGE_TEXT;
         $this->send($this->createMailer(), ['text@example.org']);
         $log = EmailLog::findOne(['email' => 'text@example.org']);
         $this->assertNull($log->html_body);
         $this->assertNotNull($log->text_body);
 
-        Module::getInstance()->settings->set('contentStorage', Configuration::CONTENT_STORAGE_NONE);
-        $this->resetConfiguration();
+        Module::getInstance()->contentStorage = Module::CONTENT_STORAGE_NONE;
         $this->send($this->createMailer(), ['none@example.org']);
         $this->assertFalse(EmailLog::findOne(['email' => 'none@example.org'])->hasContent());
     }

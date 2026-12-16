@@ -23,10 +23,35 @@ use yii\web\NotFoundHttpException;
  */
 class Module extends \humhub\components\Module
 {
+    public const CONTENT_STORAGE_FULL = 'full';
+    public const CONTENT_STORAGE_TEXT = 'text';
+    public const CONTENT_STORAGE_NONE = 'none';
+
     /**
      * @var string defines the icon
      */
     public $icon = 'envelope';
+
+    /**
+     * @var string Email content stored in the logs: self::CONTENT_STORAGE_FULL (HTML and plain text),
+     * self::CONTENT_STORAGE_TEXT (plain text only) or self::CONTENT_STORAGE_NONE (no content, the default).
+     * Change it in the file configuration (protected/config/common.php) only for developing or testing,
+     * never in production: emails contain personal data, and storing them is not GDPR compliant.
+     */
+    public string $contentStorage = self::CONTENT_STORAGE_NONE;
+
+    /**
+     * @var bool Whether the values of the URL parameters of $redactedUrlParameters are replaced with
+     * EmailLog::REDACTED in the stored content, so that the secret tokens of emails such as password recovery,
+     * registration invitation or email change cannot be used to take over an account.
+     * Only used when $contentStorage stores content.
+     */
+    public bool $redactTokens = true;
+
+    /**
+     * @var string[] Names of the URL query parameters whose values are redacted when $redactTokens is true
+     */
+    public array $redactedUrlParameters = ['token', 'key', 'secret', 'password', 'hash', 'code', 'signature', 'sig', 'auth', 'access_token'];
 
     private ?Configuration $_configuration = null;
 
