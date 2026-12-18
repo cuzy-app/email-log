@@ -190,6 +190,25 @@ class EmailLog extends ActiveRecord
         ];
     }
 
+    /**
+     * The number of logs per status, every status included (0 without logs)
+     *
+     * @return array<string, int> status => count
+     */
+    public static function getStatusCounts(): array
+    {
+        $counts = array_fill_keys(array_keys(static::getStatusLabels()), 0);
+        $rows = static::find()
+            ->select(['status', 'count' => 'COUNT(*)'])
+            ->groupBy('status')
+            ->asArray()
+            ->all();
+        foreach ($rows as $row) {
+            $counts[$row['status']] = (int)$row['count'];
+        }
+        return $counts;
+    }
+
     public function getStatusLabel(): string
     {
         return static::getStatusLabels()[$this->status] ?? $this->status;

@@ -147,7 +147,12 @@ class EmailLogTableTest extends HumHubDbTestCase
         $this->assertSame('old@other.org (CC)', $row['cells']->email['text']);
         $this->assertSame('Old one', $row['cells']->email['subtitle']);
         $this->assertSame(EmailLog::STATUS_FAILED, $row['cells']->status[0]['value']);
-        $this->assertSame([], array_column($row['actions'], 'id'), '"View email" only for a stored content');
+        $this->assertSame([], array_column($row['actions'], 'id'), '"View email" only for a stored content, "Show error" only with an error');
+        $this->assertArrayNotHasKey('error', (array)$row['cells'], 'no error column');
+
+        EmailLog::updateAll(['error' => 'Connection refused'], ['email' => 'old@other.org']);
+        $row = $this->index(['status' => EmailLog::STATUS_FAILED, 'q' => 'other.org'])['results'][0];
+        $this->assertSame(['error'], array_column($row['actions'], 'id'));
         $this->assertStringContainsString('email-log%2Fadmin%2Fdetail', $row['detailUrl']);
 
         $recent = $this->index(['period' => date('Y-m-d', strtotime('-7 days')) . '..', 'q' => 'other.org']);

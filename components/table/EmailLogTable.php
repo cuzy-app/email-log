@@ -18,9 +18,9 @@ use Yii;
 
 /**
  * The email logs (Administration › Email log, `widgets\EmailLogTable`, rows from `GET /api/v2/email-log/log`):
- * the recipient with the subject, the user, the status (with the error as an optional column) and when sent. A
+ * the recipient with the subject, the user, the status and when sent. A
  * row expands to its detail (`widgets\EmailLogDetail`: a preview of the content, the stored versions, the error);
- * "View email" opens the stored content in a dialog, from which the email can be resent.
+ * "View email" opens the stored content in a dialog, from which the email can be resent; "Show error" opens the error of a log that has one.
  *
  * Created through the DI container, so a module may replace it or change columns and actions on
  * {@see self::EVENT_INIT}.
@@ -44,7 +44,6 @@ class EmailLogTable extends DataTable
             new ColumnDefinition('email', ColumnDefinition::TYPE_MAIN, Yii::t('EmailLogModule.base', 'Email'), sort: 'email', sortOrder: 100),
             new ColumnDefinition('user', ColumnDefinition::TYPE_TEXT, Yii::t('EmailLogModule.base', 'User'), priority: 3, sortOrder: 200),
             new ColumnDefinition('status', ColumnDefinition::TYPE_BADGE, Yii::t('EmailLogModule.base', 'Status'), priority: 1, sort: 'status', filter: 'status', sortOrder: 300, narrow: true),
-            new ColumnDefinition('error', ColumnDefinition::TYPE_TEXT, Yii::t('EmailLogModule.base', 'Error'), priority: 4, sortOrder: 400, visible: false),
             new ColumnDefinition('createdAt', ColumnDefinition::TYPE_DATE, Yii::t('EmailLogModule.base', 'Date'), priority: 2, sort: 'createdAt', sortOrder: 500),
         ];
     }
@@ -63,6 +62,15 @@ class EmailLogTable extends DataTable
                 icon: 'eye',
                 visible: static fn(EmailLog $log): bool => $log->hasContent(),
                 sortOrder: 100,
+            ),
+            new RowAction(
+                'error',
+                Yii::t('EmailLogModule.admin', 'Show error'),
+                RowAction::KIND_MODAL,
+                static fn(EmailLog $log) => ['/email-log/admin/error', 'id' => $log->id],
+                icon: 'alert-triangle',
+                visible: static fn(EmailLog $log): bool => (string)$log->error !== '',
+                sortOrder: 200,
             ),
         ];
     }
@@ -100,7 +108,6 @@ class EmailLogTable extends DataTable
                 'value' => $model->status,
                 'tone' => EmailLog::getStatusColors()[$model->status] ?? null,
             ]],
-            'error' => $model->error ? ['text' => $model->error, 'title' => $model->error] : null,
             'createdAt' => [
                 'value' => Yii::$app->formatter->asDatetime($model->created_at, 'php:c'),
                 'text' => Yii::$app->formatter->asDatetime($model->created_at, 'short'),

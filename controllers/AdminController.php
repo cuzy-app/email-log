@@ -58,6 +58,18 @@ class AdminController extends Controller
     }
 
     /**
+     * The error of a log, in a dialog ("Show error" in the row menu of the table)
+     *
+     * @throws NotFoundHttpException
+     */
+    public function actionError($id)
+    {
+        return $this->renderAjax('error', [
+            'model' => $this->findModel($id),
+        ]);
+    }
+
+    /**
      * @throws NotFoundHttpException
      */
     public function actionResend($id)

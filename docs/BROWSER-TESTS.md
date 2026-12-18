@@ -26,7 +26,7 @@ Ask the user for these emails before starting (they are not written here, as thi
   Search `TEST1`'s last name: their emails are listed.
 - Interaction: the Status filter and the Period filter (a From and a To date, either one left empty for an open end) narrow
   the list and appear in the page URL; reloading the page keeps them; clicking a status chip sets the Status filter;
-  sorting by recipient, status and date works; the columns chooser offers the "Error" column.
+  sorting by recipient, status and date works; there is no "Error" column.
 - Link: `HUMHUB/email-log/admin/index?status=failed` (the link of the "Email sending errors" notification) opens the
   table filtered on the failed emails.
 - Note: a search containing `@` now matches the beginning of the address only: searching `@` followed by the domain of `TEST1`'s email alone lists
@@ -41,7 +41,8 @@ Ask the user for these emails before starting (they are not written here, as thi
   Expanding another row collapses it.
 - Interaction: "View email" in the row's ⋮ menu: the HTML and plain-text versions open and display correctly;
   "Resend" asks for confirmation. An email whose content was not stored has no "View email" and its detail says
-  "Not stored".
+  "Not stored". "Show error" in the ⋮ menu of a failed email opens its error in a dialog; an email without an error
+  has no "Show error".
 
 **T3. Accessibility of the email dialog** [quick] — as `ADMIN`, `HUMHUB/email-log/admin/index`
 - Covers: the HTML preview has a title.
