@@ -108,6 +108,35 @@ class EmailLogTableTest extends HumHubDbTestCase
         $this->assertSame(['mary@example.com'], $emails, 'Matched by username');
     }
 
+    public function testAnAnonymizedLogShowsNoAddress(): void
+    {
+        EmailLog::updateAll(['email' => EmailLog::ANONYMIZED, 'user_id' => null], ['email' => 'old@other.org']);
+        $this->becomeUser('Admin');
+
+        $response = $this->index(['status' => EmailLog::STATUS_FAILED, 'q' => 'Old one']);
+        $this->assertSame(1, $response['total']);
+        $this->assertSame('Anonymized (deleted user) (CC)', $response['results'][0]['cells']->email['text']);
+    }
+
+    public function testWildcardsInAnEmailTermAreMatchedLiterally(): void
+    {
+        Yii::$app->db->createCommand()->batchInsert(
+            'email_log',
+            ['created_at', 'email', 'recipient_type', 'subject', 'status'],
+            [
+                [date('Y-m-d H:i:s'), 'john_doe@example.com', EmailLog::RECIPIENT_TYPE_TO, 'Hello', EmailLog::STATUS_SUCCESS],
+                [date('Y-m-d H:i:s'), 'johnxdoe@example.com', EmailLog::RECIPIENT_TYPE_TO, 'Hello', EmailLog::STATUS_SUCCESS],
+            ],
+        )->execute();
+
+        $this->becomeUser('Admin');
+        [, $emails] = $this->search('john_doe@');
+        $this->assertSame(['john_doe@example.com'], $emails);
+
+        [, $emails] = $this->search('j%@');
+        $this->assertSame([], $emails);
+    }
+
     public function testStatusAndPeriodFiltersAndRows(): void
     {
         $this->becomeUser('Admin');

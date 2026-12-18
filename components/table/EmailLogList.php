@@ -126,7 +126,9 @@ class EmailLogList extends FilterableList
     public static function applySearch(ActiveQuery $query, string $keywords): void
     {
         if (self::looksLikeEmail($keywords)) {
-            $query->andWhere(['like', 'email_log.email', $keywords . '%', false]);
+            // Escaped by hand, as the `%` suffix must stay a wildcard (`_` is common in email addresses)
+            $escaped = strtr($keywords, ['%' => '\%', '_' => '\_', '\\' => '\\\\']);
+            $query->andWhere(['like', 'email_log.email', $escaped . '%', false]);
             return;
         }
 

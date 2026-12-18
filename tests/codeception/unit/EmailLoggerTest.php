@@ -14,6 +14,7 @@ use humhub\modules\emailLog\components\EmailLogger;
 use humhub\modules\emailLog\models\EmailLog;
 use humhub\modules\emailLog\Module;
 use humhub\modules\emailLog\notifications\EmailSendingFailed;
+use humhub\modules\notification\components\NotificationManager;
 use humhub\modules\notification\models\Notification;
 use RuntimeException;
 use Symfony\Component\Mailer\Envelope;
@@ -29,6 +30,9 @@ class EmailLoggerTest extends HumHubDbTestCase
     protected function setUp(): void
     {
         parent::setUp();
+
+        // The module logs the emails sent by any test while it is enabled, and fixtures don't reset its table
+        EmailLog::deleteAll();
 
         $module = Module::getInstance();
         $module->contentStorage = Module::CONTENT_STORAGE_FULL;
@@ -157,11 +161,11 @@ class EmailLoggerTest extends HumHubDbTestCase
         $this->assertSame('RuntimeException: Connection refused', $log->error);
         $this->assertSame(EmailLog::STATUS_FAILED, EmailLog::findOne(['email' => 'failed-again@example.org'])->status);
 
-        $notifiedLogIds = Notification::find()
-            ->select('source_pk')
-            ->distinct()
-            ->where(['class' => EmailSendingFailed::class])
-            ->column();
-        $this->assertSame([$log->id], array_map('intval', $notifiedLogIds), 'Only the first failure of the hour is notified');
+        // The notification has no source: tell the notified failure by its text
+        $records = Notification::findAll(['class' => EmailSendingFailed::class, 'user_id' => 1]);
+        $this->assertCount(1, $records, 'Only the first failure of the hour is notified');
+        $web = NotificationManager::load($records[0])->asWeb();
+        $this->assertStringContainsString('failed@example.org', $web);
+        $this->assertStringNotContainsString('failed-again@example.org', $web);
     }
 }

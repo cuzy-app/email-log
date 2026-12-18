@@ -81,9 +81,12 @@ class EmailLogTable extends DataTable
     protected function cells($model): array
     {
         /** @var EmailLog $model */
-        $recipient = $model->recipient_type !== EmailLog::RECIPIENT_TYPE_TO
-            ? $model->email . ' (' . strtoupper($model->recipient_type) . ')'
+        $email = $model->isAnonymized()
+            ? Yii::t('EmailLogModule.base', 'Anonymized (deleted user)')
             : $model->email;
+        $recipient = $model->recipient_type !== EmailLog::RECIPIENT_TYPE_TO
+            ? $email . ' (' . strtoupper($model->recipient_type) . ')'
+            : $email;
 
         return [
             'email' => [

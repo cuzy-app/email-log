@@ -50,11 +50,13 @@ class AccessCest
 
         $I->amOnRoute('/email-log/admin/index');
         $I->seeResponseCodeIs(200);
-        $I->see('Welcome to the network');
+        // The data table loads its rows from `api/v2/email-log/log` (EmailLogTableTest)
+        $I->see('Email logs');
 
         $I->amOnRoute('/email-log/admin/view', ['id' => $this->logId]);
         $I->seeResponseCodeIs(200);
-        $I->see('someone@example.org');
+        // The dialog shows the content under the subject; the address is in the table's row
+        $I->see('Welcome to the network');
 
         $I->amOnRoute('/email-log/config');
         $I->seeResponseCodeIs(200);
