@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Tot',
-  'All statuses' => 'Tots els estats',
   'Email logs' => 'Registres de correu electrònic',
   'HTML' => 'HTML',
   'Plain text' => 'Text sense format',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Configuració',
   'The content of this email has not been stored.' => 'El contingut d\'aquest correu electrònic no s\'ha emmagatzemat.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Aquest correu electrònic conté enllaços redactats ( {redacted} ) que ja no funcionaran.',
-  'View' => 'Vista',
+  'Content' => 'Contingut',
+  'Not stored' => 'No emmagatzemat',
+  'Period' => 'Període',
+  'Preview' => 'Previsualització',
+  'Search' => 'Cerca',
+  'View email' => 'Mostra el correu electrònic',
+  'links redacted' => 'enllaços ocults',
+  '{count} email' => '{count} correu electrònic',
+  '{count} emails' => '{count} correus electrònics',
+  '{from}–{to} of {total} emails' => '{from}–{to} de {total} correus electrònics',
 ];

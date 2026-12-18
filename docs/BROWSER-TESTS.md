@@ -30,8 +30,16 @@ Duration: about 10 minutes for the full run; about 4 minutes for the **quick run
 - Note: a search containing `@` now matches the beginning of the address only: searching `@passinbox.com` alone lists
   nothing. Report it as a question, not a bug.
 
-**T2. Email detail** — as `ADMIN`, one email of the list, "View" in the row's ⋮ menu
-- Display: the HTML and plain-text versions open and display correctly.
+**T2. Email detail** — as `ADMIN`, one email of the list
+- Display: the chevron (first column) expands the row: the whole subject, a preview of the text (one paragraph, no CSS or HTML code),
+  the stored versions ("HTML, Plain text", "(links redacted)" when links were removed) and, for a failed email,
+  its error on the whole width; nothing else of the columns (address, user, status, date) is repeated.
+  A subject cut off in the table shows in full in its tooltip on hover; Tab does not stop on it (the detail
+  shows it in full).
+  Expanding another row collapses it.
+- Interaction: "View email" in the row's ⋮ menu: the HTML and plain-text versions open and display correctly;
+  "Resend" asks for confirmation. An email whose content was not stored has no "View email" and its detail says
+  "Not stored".
 
 **T3. Configuration** [quick] — as `ADMIN`, Administration > Modules > Email Log > Configure (`HUMHUB/email-log/config`)
 - Display: the page opens and every field is displayed correctly, with its hint.

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Všetky',
-  'All statuses' => 'Všetky stavy',
   'Email logs' => 'Denníky e-mailov',
   'HTML' => 'HTML',
   'Plain text' => 'Obyčajný text',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Nastavenia',
   'The content of this email has not been stored.' => 'Obsah tohto e-mailu nebol uložený.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Tento e-mail obsahuje redigované odkazy ( {redacted} ), ktoré už nebudú fungovať.',
-  'View' => 'Zobraziť',
+  'Content' => 'Obsah',
+  'Not stored' => 'Neuložené',
+  'Period' => 'Obdobie',
+  'Preview' => 'Náhľad',
+  'Search' => 'Hľadať',
+  'View email' => 'Zobraziť e-mail',
+  'links redacted' => 'odkazy odstránené',
+  '{count} email' => '{count} e-mail',
+  '{count} emails' => '{count} e-mailov',
+  '{from}–{to} of {total} emails' => '{from}–{to} z {total} e-mailov',
 ];

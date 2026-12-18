@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Kaikki',
-  'All statuses' => 'Kaikki tilat',
   'Email logs' => 'Sähköpostilokit',
   'HTML' => 'HTML-koodi',
   'Plain text' => 'Pelkkä teksti',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Asetukset',
   'The content of this email has not been stored.' => 'Tämän sähköpostin sisältöä ei ole tallennettu.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Tämä sähköposti sisältää sensuroimattomia linkkejä ( {redacted} ), jotka eivät enää toimi.',
-  'View' => 'Näytä',
+  'Content' => 'Sisältö',
+  'Not stored' => 'Ei tallennettu',
+  'Period' => 'Ajanjakso',
+  'Preview' => 'Esikatselu',
+  'Search' => 'Haku',
+  'View email' => 'Näytä sähköposti',
+  'links redacted' => 'linkit poistettu',
+  '{count} email' => '{count} sähköposti',
+  '{count} emails' => '{count} sähköpostia',
+  '{from}–{to} of {total} emails' => '{from}–{to} / {total} sähköpostia',
 ];

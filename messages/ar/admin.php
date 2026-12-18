@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'الجميع',
-  'All statuses' => 'جميع الحالات',
   'Email logs' => 'سجلات البريد الإلكتروني',
   'HTML' => 'HTML',
   'Plain text' => 'نص عادي',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'إعدادات',
   'The content of this email has not been stored.' => 'لم يتم تخزين محتوى هذه الرسالة الإلكترونية.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'تحتوي هذه الرسالة الإلكترونية على روابط محجوبة ( {redacted} ) لن تعمل بعد الآن.',
-  'View' => 'منظر',
+  'Content' => 'المحتوى',
+  'Not stored' => 'غير محفوظ',
+  'Period' => 'الفترة',
+  'Preview' => 'معاينة',
+  'Search' => 'بحث',
+  'View email' => 'عرض البريد الإلكتروني',
+  'links redacted' => 'تمت إزالة الروابط',
+  '{count} email' => '{count} بريد إلكتروني',
+  '{count} emails' => '{count} رسالة بريد إلكتروني',
+  '{from}–{to} of {total} emails' => '{from}–{to} من أصل {total} رسالة بريد إلكتروني',
 ];

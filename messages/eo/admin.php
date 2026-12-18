@@ -1,0 +1,22 @@
+<?php
+return [
+  'Content' => 'Enhavo',
+  'Email logs' => '',
+  'HTML' => '',
+  'Not stored' => 'Ne konservita',
+  'Period' => 'Periodo',
+  'Plain text' => '',
+  'Preview' => 'Antaŭvido',
+  'Resend' => '',
+  'Resend this email?' => '',
+  'Search' => 'Serĉi',
+  'Search by email address, subject, user name or ID' => '',
+  'Settings' => '',
+  'The content of this email has not been stored.' => '',
+  'This email contains redacted links ({redacted}) that will not work anymore.' => '',
+  'View email' => 'Montri retleteron',
+  'links redacted' => 'ligiloj forigitaj',
+  '{count} email' => '{count} retletero',
+  '{count} emails' => '{count} retleteroj',
+  '{from}–{to} of {total} emails' => '{from}–{to} el {total} retleteroj',
+];

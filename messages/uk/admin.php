@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Усі',
-  'All statuses' => 'Усі статуси',
   'Email logs' => 'Журнали електронної пошти',
   'HTML' => 'HTML',
   'Plain text' => 'Звичайний текст',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Налаштування',
   'The content of this email has not been stored.' => 'Вміст цього електронного листа не збережено.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Цей електронний лист містить відредаговані посилання ( {redacted} ), які більше не працюватимуть.',
-  'View' => 'Переглянути',
+  'Content' => 'Вміст',
+  'Not stored' => 'Не збережено',
+  'Period' => 'Період',
+  'Preview' => 'Попередній перегляд',
+  'Search' => 'Пошук',
+  'View email' => 'Переглянути лист',
+  'links redacted' => 'посилання приховано',
+  '{count} email' => '{count} лист',
+  '{count} emails' => '{count} листів',
+  '{from}–{to} of {total} emails' => '{from}–{to} з {total} листів',
 ];

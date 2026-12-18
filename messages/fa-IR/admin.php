@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'همه',
-  'All statuses' => 'همه وضعیت‌ها',
   'Email logs' => 'گزارش‌های ایمیل',
   'HTML' => 'اچ‌تی‌ام‌ال',
   'Plain text' => 'متن ساده',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'تنظیمات',
   'The content of this email has not been stored.' => 'محتوای این ایمیل ذخیره نشده است.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'این ایمیل حاوی لینک‌های ویرایش‌شده ( {redacted} ) است که دیگر کار نخواهند کرد.',
-  'View' => 'مشاهده',
+  'Content' => 'محتوا',
+  'Not stored' => 'ذخیره نشده',
+  'Period' => 'بازه زمانی',
+  'Preview' => 'پیش‌نمایش',
+  'Search' => 'جستجو',
+  'View email' => 'نمایش ایمیل',
+  'links redacted' => 'پیوندها حذف شدند',
+  '{count} email' => '{count} ایمیل',
+  '{count} emails' => '{count} ایمیل',
+  '{from}–{to} of {total} emails' => '{from}–{to} از {total} ایمیل',
 ];

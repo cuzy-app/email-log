@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Visi',
-  'All statuses' => 'Visi statusi',
   'Email logs' => 'E-pasta žurnāli',
   'HTML' => 'HTML',
   'Plain text' => 'Vienkāršs teksts',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Iestatījumi',
   'The content of this email has not been stored.' => 'Šī e-pasta saturs nav saglabāts.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Šajā e-pastā ir rediģētas saites ( {redacted} ), kas vairs nedarbosies.',
-  'View' => 'Skatīt',
+  'Content' => 'Saturs',
+  'Not stored' => 'Nav saglabāts',
+  'Period' => 'Periods',
+  'Preview' => 'Priekšskatījums',
+  'Search' => 'Meklēt',
+  'View email' => 'Skatīt e-pastu',
+  'links redacted' => 'saites noņemtas',
+  '{count} email' => '{count} e-pasts',
+  '{count} emails' => '{count} e-pasti',
+  '{from}–{to} of {total} emails' => '{from}–{to} no {total} e-pastiem',
 ];

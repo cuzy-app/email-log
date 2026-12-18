@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Zote',
-  'All statuses' => 'Hali zote',
   'Email logs' => 'Kumbukumbu za barua pepe',
   'HTML' => 'HTML',
   'Plain text' => 'Maandishi rahisi',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Mipangilio',
   'The content of this email has not been stored.' => 'Maudhui ya barua pepe hii hayajahifadhiwa.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Barua pepe hii ina viungo vilivyorekebishwa ( {redacted} ) ambavyo havitafanya kazi tena.',
-  'View' => 'Tazama',
+  'Content' => 'Maudhui',
+  'Not stored' => 'Haijahifadhiwa',
+  'Period' => 'Kipindi',
+  'Preview' => 'Onyesho la kukagua',
+  'Search' => 'Tafuta',
+  'View email' => 'Tazama barua pepe',
+  'links redacted' => 'viungo vimefichwa',
+  '{count} email' => 'barua pepe {count}',
+  '{count} emails' => 'barua pepe {count}',
+  '{from}–{to} of {total} emails' => '{from}–{to} kati ya barua pepe {total}',
 ];

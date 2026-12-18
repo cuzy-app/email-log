@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Всички',
-  'All statuses' => 'Всички статуси',
   'Email logs' => 'Дневници по имейл',
   'HTML' => 'HTML',
   'Plain text' => 'Обикновен текст',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Настройки',
   'The content of this email has not been stored.' => 'Съдържанието на този имейл не е съхранено.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Този имейл съдържа редактирани връзки ( {redacted} ), които вече няма да работят.',
-  'View' => 'Преглед',
+  'Content' => 'Съдържание',
+  'Not stored' => 'Не е съхранено',
+  'Period' => 'Период',
+  'Preview' => 'Преглед',
+  'Search' => 'Търсене',
+  'View email' => 'Преглед на имейла',
+  'links redacted' => 'линковете са скрити',
+  '{count} email' => '{count} имейл',
+  '{count} emails' => '{count} имейла',
+  '{from}–{to} of {total} emails' => '{from}–{to} от {total} имейла',
 ];

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Semua',
-  'All statuses' => 'Semua status',
   'Email logs' => 'Catatan email',
   'HTML' => 'HTML',
   'Plain text' => 'Teks biasa',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Pengaturan',
   'The content of this email has not been stored.' => 'Isi email ini belum disimpan.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Email ini berisi tautan yang disensor ( {redacted} ) yang tidak akan berfungsi lagi.',
-  'View' => 'Melihat',
+  'Content' => 'Konten',
+  'Not stored' => 'Tidak disimpan',
+  'Period' => 'Periode',
+  'Preview' => 'Pratinjau',
+  'Search' => 'Cari',
+  'View email' => 'Lihat email',
+  'links redacted' => 'tautan disunting',
+  '{count} email' => '{count} email',
+  '{count} emails' => '{count} email',
+  '{from}–{to} of {total} emails' => '{from}–{to} dari {total} email',
 ];

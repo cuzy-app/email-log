@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Tutto',
-  'All statuses' => 'Tutti gli stati',
   'Email logs' => 'Registri delle email',
   'HTML' => 'HTML',
   'Plain text' => 'Testo semplice',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Impostazioni',
   'The content of this email has not been stored.' => 'Il contenuto di questa email non è stato memorizzato.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Questa email contiene link oscurati ( {redacted} ) che non funzioneranno più.',
-  'View' => 'Visualizzazione',
+  'Content' => 'Contenuto',
+  'Not stored' => 'Non memorizzato',
+  'Period' => 'Periodo',
+  'Preview' => 'Anteprima',
+  'Search' => 'Cerca',
+  'View email' => 'Visualizza email',
+  'links redacted' => 'link oscurati',
+  '{count} email' => '{count} email',
+  '{count} emails' => '{count} email',
+  '{from}–{to} of {total} emails' => '{from}–{to} di {total} email',
 ];

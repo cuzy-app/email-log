@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Alle',
-  'All statuses' => 'Alle statussen',
   'Email logs' => 'E-maillogboeken',
   'HTML' => 'HTML',
   'Plain text' => 'Platte tekst',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Instellingen',
   'The content of this email has not been stored.' => 'De inhoud van deze e-mail is niet opgeslagen.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Deze e-mail bevat gecensureerde links ( {redacted} ) die niet meer werken.',
-  'View' => 'Weergave',
+  'Content' => 'Inhoud',
+  'Not stored' => 'Niet opgeslagen',
+  'Period' => 'Periode',
+  'Preview' => 'Voorbeeld',
+  'Search' => 'Zoeken',
+  'View email' => 'E-mail bekijken',
+  'links redacted' => 'links gecensureerd',
+  '{count} email' => '{count} e-mail',
+  '{count} emails' => '{count} e-mails',
+  '{from}–{to} of {total} emails' => '{from}–{to} van {total} e-mails',
 ];

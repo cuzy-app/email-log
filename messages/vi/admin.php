@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Tất cả',
-  'All statuses' => 'Tất cả trạng thái',
   'Email logs' => 'Nhật ký email',
   'HTML' => 'HTML',
   'Plain text' => 'Văn bản thuần túy',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Cài đặt',
   'The content of this email has not been stored.' => 'Nội dung email này chưa được lưu trữ.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Email này chứa các liên kết đã bị xóa ( {redacted} ) và sẽ không còn hoạt động nữa.',
-  'View' => 'Xem',
+  'Content' => 'Nội dung',
+  'Not stored' => 'Không được lưu',
+  'Period' => 'Khoảng thời gian',
+  'Preview' => 'Xem trước',
+  'Search' => 'Tìm kiếm',
+  'View email' => 'Xem email',
+  'links redacted' => 'liên kết đã bị ẩn',
+  '{count} email' => '{count} email',
+  '{count} emails' => '{count} email',
+  '{from}–{to} of {total} emails' => '{from}–{to} trong tổng số {total} email',
 ];

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Hammasi',
-  'All statuses' => 'Barcha holatlar',
   'Email logs' => 'Elektron pochta jurnallari',
   'HTML' => 'HTML',
   'Plain text' => 'Oddiy matn',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Sozlamalar',
   'The content of this email has not been stored.' => 'Ushbu elektron pochta xabarining mazmuni saqlanmadi.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Ushbu elektron pochtada endi ishlamaydigan o\'zgartirilgan havolalar ( {redacted} ) mavjud.',
-  'View' => 'Ko\'rish',
+  'Content' => 'Mazmun',
+  'Not stored' => 'Saqlanmagan',
+  'Period' => 'Davr',
+  'Preview' => 'Oldindan koʻrish',
+  'Search' => 'Qidirish',
+  'View email' => 'Elektron pochtani koʻrish',
+  'links redacted' => 'havolalar oʻchirildi',
+  '{count} email' => '{count} ta elektron xat',
+  '{count} emails' => '{count} ta elektron xat',
+  '{from}–{to} of {total} emails' => '{from}–{to} / {total} ta elektron xat',
 ];

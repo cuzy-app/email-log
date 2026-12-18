@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'ሁሉም',
-  'All statuses' => 'ሁሉም ሁኔታዎች',
   'Email logs' => 'የኢሜይል ምዝግብ ማስታወሻዎች',
   'HTML' => 'ኤችቲኤምኤል',
   'Plain text' => 'ተራ ጽሑፍ',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'ቅንብሮች',
   'The content of this email has not been stored.' => 'የዚህ ኢሜይል ይዘት አልተከማቸም።',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'ይህ ኢሜይል የተሰረዙ አገናኞችን ( {redacted} ) ይዟል፤ እነዚህም ከእንግዲህ የማይሰሩ ናቸው።',
-  'View' => 'ይመልከቱ',
+  'Content' => 'ይዘት',
+  'Not stored' => 'አልተከማቸም',
+  'Period' => 'ጊዜ',
+  'Preview' => 'ቅድመ-ዕይታ',
+  'Search' => 'ፈልግ',
+  'View email' => 'ኢሜይሉን ይመልከቱ',
+  'links redacted' => 'ማገናኛዎች ተሰርዘዋል',
+  '{count} email' => '{count} ኢሜይል',
+  '{count} emails' => '{count} ኢሜይሎች',
+  '{from}–{to} of {total} emails' => '{from}–{to} ከ{total} ኢሜይሎች',
 ];

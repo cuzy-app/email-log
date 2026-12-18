@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Tüm',
-  'All statuses' => 'Tüm durumlar',
   'Email logs' => 'E-posta kayıtları',
   'HTML' => 'HTML',
   'Plain text' => 'Düz metin',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Ayarlar',
   'The content of this email has not been stored.' => 'Bu e-postanın içeriği kaydedilmemiştir.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Bu e-posta, artık çalışmayacak olan gizlenmiş bağlantılar ( {redacted} ) içermektedir.',
-  'View' => 'Görüş',
+  'Content' => 'İçerik',
+  'Not stored' => 'Kaydedilmedi',
+  'Period' => 'Dönem',
+  'Preview' => 'Önizleme',
+  'Search' => 'Ara',
+  'View email' => 'E-postayı görüntüle',
+  'links redacted' => 'bağlantılar gizlendi',
+  '{count} email' => '{count} e-posta',
+  '{count} emails' => '{count} e-posta',
+  '{from}–{to} of {total} emails' => '{from}–{to} / {total} e-posta',
 ];

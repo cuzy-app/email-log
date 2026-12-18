@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Të gjitha',
-  'All statuses' => 'Të gjitha statuset',
   'Email logs' => 'Regjistrat e email-eve',
   'HTML' => 'HTML',
   'Plain text' => 'Tekst i thjeshtë',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Cilësimet',
   'The content of this email has not been stored.' => 'Përmbajtja e këtij email-i nuk është ruajtur.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Ky email përmban lidhje të redaktuara ( {redacted} ) që nuk do të funksionojnë më.',
-  'View' => 'Pamje',
+  'Content' => 'Përmbajtja',
+  'Not stored' => 'Nuk është ruajtur',
+  'Period' => 'Periudha',
+  'Preview' => 'Shikim paraprak',
+  'Search' => 'Kërko',
+  'View email' => 'Shiko email-in',
+  'links redacted' => 'lidhjet u fshehën',
+  '{count} email' => '{count} email',
+  '{count} emails' => '{count} email-e',
+  '{from}–{to} of {total} emails' => '{from}–{to} nga {total} email-e',
 ];

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Tous',
-  'All statuses' => 'Tous les statuts',
   'Email logs' => 'Journaux de courriel',
   'HTML' => 'HTML',
   'Plain text' => 'Texte brut',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Paramètres',
   'The content of this email has not been stored.' => 'Le contenu de ce courriel n\'a pas été enregistré.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Ce courriel contient des liens expurgés ( {redacted} ) qui ne fonctionneront plus.',
-  'View' => 'Voir',
+  'Content' => 'Contenu',
+  'Not stored' => 'Non enregistré',
+  'Period' => 'Période',
+  'Preview' => 'Aperçu',
+  'Search' => 'Rechercher',
+  'View email' => 'Voir l\'e-mail',
+  'links redacted' => 'liens expurgés',
+  '{count} email' => '{count} e-mail',
+  '{count} emails' => '{count} e-mails',
+  '{from}–{to} of {total} emails' => '{from}–{to} sur {total} e-mails',
 ];

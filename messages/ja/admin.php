@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => '全て',
-  'All statuses' => 'すべてのステータス',
   'Email logs' => 'メールログ',
   'HTML' => 'HTML',
   'Plain text' => 'プレーンテキスト',
@@ -11,5 +9,14 @@ return [
   'Settings' => '設定',
   'The content of this email has not been stored.' => 'このメールの内容は保存されていません。',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'このメールには、現在機能しないリンク（ {redacted} ）が含まれています。',
-  'View' => 'ビュー',
+  'Content' => '内容',
+  'Not stored' => '保存されていません',
+  'Period' => '期間',
+  'Preview' => 'プレビュー',
+  'Search' => '検索',
+  'View email' => 'メールを表示',
+  'links redacted' => 'リンクは削除されています',
+  '{count} email' => '{count} 件のメール',
+  '{count} emails' => '{count} 件のメール',
+  '{from}–{to} of {total} emails' => '{from}–{to} / 全 {total} 件のメール',
 ];

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Все',
-  'All statuses' => 'Все статусы',
   'Email logs' => 'Журналы электронной почты',
   'HTML' => 'HTML',
   'Plain text' => 'Простой текст',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Настройки',
   'The content of this email has not been stored.' => 'Содержимое этого электронного письма не сохранено.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'В этом электронном письме содержатся скрытые ссылки ( {redacted} ), которые больше не будут работать.',
-  'View' => 'Вид',
+  'Content' => 'Содержимое',
+  'Not stored' => 'Не сохранено',
+  'Period' => 'Период',
+  'Preview' => 'Предпросмотр',
+  'Search' => 'Поиск',
+  'View email' => 'Просмотреть письмо',
+  'links redacted' => 'ссылки удалены',
+  '{count} email' => '{count} письмо',
+  '{count} emails' => '{count} писем',
+  '{from}–{to} of {total} emails' => '{from}–{to} из {total} писем',
 ];

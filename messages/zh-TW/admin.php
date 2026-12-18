@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => '全部',
-  'All statuses' => '所有狀態',
   'Email logs' => '電子郵件日誌',
   'HTML' => 'HTML',
   'Plain text' => '純文字',
@@ -11,5 +9,14 @@ return [
   'Settings' => '設定',
   'The content of this email has not been stored.' => '此郵件內容未被儲存。',
   'This email contains redacted links ({redacted}) that will not work anymore.' => '此郵件包含已失效的連結（ {redacted} ），這些連結將無法使用。',
-  'View' => '看法',
+  'Content' => '內容',
+  'Not stored' => '未儲存',
+  'Period' => '期間',
+  'Preview' => '預覽',
+  'Search' => '搜尋',
+  'View email' => '檢視郵件',
+  'links redacted' => '連結已隱藏',
+  '{count} email' => '{count} 封郵件',
+  '{count} emails' => '{count} 封郵件',
+  '{from}–{to} of {total} emails' => '{from}–{to}，共 {total} 封郵件',
 ];

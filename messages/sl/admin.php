@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Vse',
-  'All statuses' => 'Vsi statusi',
   'Email logs' => 'Dnevniki e-pošte',
   'HTML' => 'HTML',
   'Plain text' => 'Navadno besedilo',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Nastavitve',
   'The content of this email has not been stored.' => 'Vsebina tega e-poštnega sporočila ni bila shranjena.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'To e-poštno sporočilo vsebuje redigirane povezave ( {redacted} ), ki ne bodo več delovale.',
-  'View' => 'Ogled',
+  'Content' => 'Vsebina',
+  'Not stored' => 'Ni shranjeno',
+  'Period' => 'Obdobje',
+  'Preview' => 'Predogled',
+  'Search' => 'Iskanje',
+  'View email' => 'Prikaži e-pošto',
+  'links redacted' => 'povezave skrite',
+  '{count} email' => '{count} e-pošta',
+  '{count} emails' => '{count} e-pošt',
+  '{from}–{to} of {total} emails' => '{from}–{to} od {total} e-pošt',
 ];

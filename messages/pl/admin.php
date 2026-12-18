@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Wszystko',
-  'All statuses' => 'Wszystkie statusy',
   'Email logs' => 'Dzienniki e-mail',
   'HTML' => 'HTML',
   'Plain text' => 'Zwykły tekst',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Ustawienia',
   'The content of this email has not been stored.' => 'Treść tej wiadomości e-mail nie została zapisana.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'W tym e-mailu znajdują się usunięte linki ( {redacted} ), które nie będą już działać.',
-  'View' => 'Pogląd',
+  'Content' => 'Treść',
+  'Not stored' => 'Nie zapisano',
+  'Period' => 'Okres',
+  'Preview' => 'Podgląd',
+  'Search' => 'Szukaj',
+  'View email' => 'Wyświetl wiadomość e-mail',
+  'links redacted' => 'linki usunięte',
+  '{count} email' => '{count} wiadomość e-mail',
+  '{count} emails' => '{count} wiadomości e-mail',
+  '{from}–{to} of {total} emails' => '{from}–{to} z {total} wiadomości e-mail',
 ];

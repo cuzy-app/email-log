@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Guztiak',
-  'All statuses' => 'Egoera guztiak',
   'Email logs' => 'Posta elektronikoaren erregistroak',
   'HTML' => 'HTMLa',
   'Plain text' => 'Testu arrunta',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Ezarpenak',
   'The content of this email has not been stored.' => 'Mezu elektroniko honen edukia ez da gorde.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Mezu elektroniko honek estekak idatzita ditu ( {redacted} ) eta ez dute gehiago funtzionatuko.',
-  'View' => 'Ikusi',
+  'Content' => 'Edukia',
+  'Not stored' => 'Ez da gordetzen',
+  'Period' => 'Epea',
+  'Preview' => 'Aurrebista',
+  'Search' => 'Bilatu',
+  'View email' => 'Ikusi mezu elektronikoa',
+  'links redacted' => 'estekak ezkutatuta',
+  '{count} email' => '{count} mezu elektroniko',
+  '{count} emails' => '{count} mezu elektroniko',
+  '{from}–{to} of {total} emails' => '{from}–{to} / {total} mezu elektroniko',
 ];

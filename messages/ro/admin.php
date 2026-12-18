@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Toate',
-  'All statuses' => 'Toate stările',
   'Email logs' => 'Jurnalele de e-mail',
   'HTML' => 'HTML',
   'Plain text' => 'Text simplu',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Setări',
   'The content of this email has not been stored.' => 'Conținutul acestui e-mail nu a fost stocat.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Acest e-mail conține linkuri redactate ( {redacted} ) care nu vor mai funcționa.',
-  'View' => 'Vedere',
+  'Content' => 'Conținut',
+  'Not stored' => 'Nestocat',
+  'Period' => 'Perioadă',
+  'Preview' => 'Previzualizare',
+  'Search' => 'Căutare',
+  'View email' => 'Vezi e-mailul',
+  'links redacted' => 'linkuri ascunse',
+  '{count} email' => '{count} e-mail',
+  '{count} emails' => '{count} de e-mailuri',
+  '{from}–{to} of {total} emails' => '{from}–{to} din {total} de e-mailuri',
 ];

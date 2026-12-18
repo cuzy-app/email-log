@@ -43,6 +43,12 @@ class EmailLog extends ActiveRecord
     public const REDACTED = '[REDACTED]';
 
     /**
+     * @var bool|int|null whether a content is stored, when a query selects it instead of the bodies (the table's
+     * list: `EmailLogList`); `null` when not selected
+     */
+    public $hasStoredContent;
+
+    /**
      * @inheritdoc
      */
     public static function tableName()
@@ -161,6 +167,10 @@ class EmailLog extends ActiveRecord
 
     public function hasContent(): bool
     {
+        if ($this->hasStoredContent !== null) {
+            return (bool)$this->hasStoredContent;
+        }
+
         return (string)$this->html_body !== '' || (string)$this->text_body !== '';
     }
 

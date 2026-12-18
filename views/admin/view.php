@@ -9,7 +9,6 @@
 use humhub\components\View;
 use humhub\helpers\Html;
 use humhub\modules\emailLog\models\EmailLog;
-use humhub\widgets\bootstrap\Badge;
 use humhub\widgets\bootstrap\Button;
 use humhub\widgets\bootstrap\Tabs;
 use humhub\widgets\modal\Modal;
@@ -59,38 +58,6 @@ if ($model->text_body) {
     'size' => Modal::SIZE_LARGE,
     'footer' => ModalButton::cancel(Yii::t('base', 'Close')) . ' ' . $resendButton,
 ]) ?>
-
-<table class="table table-sm">
-    <tr>
-        <th><?= $model->getAttributeLabel('created_at') ?></th>
-        <td><?= Yii::$app->formatter->asDatetime($model->created_at) ?></td>
-    </tr>
-    <tr>
-        <th><?= $model->getAttributeLabel('email') ?></th>
-        <td>
-            <?= Html::encode($model->email) ?>
-            <?php if ($model->recipient_type !== EmailLog::RECIPIENT_TYPE_TO): ?>
-                <?= Badge::neutral(strtoupper($model->recipient_type)) ?>
-            <?php endif; ?>
-        </td>
-    </tr>
-    <?php if ($model->user): ?>
-        <tr>
-            <th><?= $model->getAttributeLabel('user_id') ?></th>
-            <td><?= Html::containerLink($model->user) ?></td>
-        </tr>
-    <?php endif; ?>
-    <tr>
-        <th><?= $model->getAttributeLabel('status') ?></th>
-        <td><?= Badge::instance($model->getStatusLabel(), EmailLog::getStatusColors()[$model->status] ?? 'neutral') ?></td>
-    </tr>
-    <?php if ($model->error): ?>
-        <tr>
-            <th><?= $model->getAttributeLabel('error') ?></th>
-            <td><pre style="white-space: pre-wrap;"><?= Html::encode($model->error) ?></pre></td>
-        </tr>
-    <?php endif; ?>
-</table>
 
 <?php if ($tabs): ?>
     <?= Tabs::widget(['items' => $tabs]) ?>

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Alla',
-  'All statuses' => 'Alla statusar',
   'Email logs' => 'E-postloggar',
   'HTML' => 'HTML',
   'Plain text' => 'Vanlig text',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Inställningar',
   'The content of this email has not been stored.' => 'Innehållet i detta e-postmeddelande har inte lagrats.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Det här e-postmeddelandet innehåller {redacted} länkar som inte längre kommer att fungera.',
-  'View' => 'Se',
+  'Content' => 'Innehåll',
+  'Not stored' => 'Inte sparat',
+  'Period' => 'Period',
+  'Preview' => 'Förhandsgranskning',
+  'Search' => 'Sök',
+  'View email' => 'Visa e-post',
+  'links redacted' => 'länkar borttagna',
+  '{count} email' => '{count} e-postmeddelande',
+  '{count} emails' => '{count} e-postmeddelanden',
+  '{from}–{to} of {total} emails' => '{from}–{to} av {total} e-postmeddelanden',
 ];

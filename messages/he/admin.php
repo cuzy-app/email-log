@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'כֹּל',
-  'All statuses' => 'כל הסטטוסים',
   'Email logs' => 'יומני דוא"ל',
   'HTML' => 'HTML',
   'Plain text' => 'טקסט רגיל',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'הגדרות',
   'The content of this email has not been stored.' => 'תוכן האימייל הזה לא נשמר.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'אימייל זה מכיל קישורים שעברו הסרת טקסט ( {redacted} ) שלא יעבדו יותר.',
-  'View' => 'נוֹף',
+  'Content' => 'תוכן',
+  'Not stored' => 'לא נשמר',
+  'Period' => 'תקופה',
+  'Preview' => 'תצוגה מקדימה',
+  'Search' => 'חיפוש',
+  'View email' => 'הצגת הדוא"ל',
+  'links redacted' => 'קישורים הוסרו',
+  '{count} email' => '{count} דוא"ל',
+  '{count} emails' => '{count} הודעות דוא"ל',
+  '{from}–{to} of {total} emails' => '{from}–{to} מתוך {total} הודעות דוא"ל',
 ];

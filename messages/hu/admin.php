@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Minden',
-  'All statuses' => 'Minden állapot',
   'Email logs' => 'E-mail naplók',
   'HTML' => 'HTML',
   'Plain text' => 'Sima szöveg',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Beállítások',
   'The content of this email has not been stored.' => 'Az e-mail tartalma nincs tárolva.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Ez az e-mail kitakart linkeket tartalmaz, amelyek a {redacted} nem fognak működni.',
-  'View' => 'Kilátás',
+  'Content' => 'Tartalom',
+  'Not stored' => 'Nincs tárolva',
+  'Period' => 'Időszak',
+  'Preview' => 'Előnézet',
+  'Search' => 'Keresés',
+  'View email' => 'E-mail megtekintése',
+  'links redacted' => 'linkek eltávolítva',
+  '{count} email' => '{count} e-mail',
+  '{count} emails' => '{count} e-mail',
+  '{from}–{to} of {total} emails' => '{from}–{to} / {total} e-mail',
 ];

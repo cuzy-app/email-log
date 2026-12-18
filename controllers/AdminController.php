@@ -12,6 +12,7 @@ namespace humhub\modules\emailLog\controllers;
 use humhub\components\access\ControllerAccess;
 use humhub\modules\admin\components\Controller;
 use humhub\modules\emailLog\models\EmailLog;
+use humhub\modules\emailLog\widgets\EmailLogDetail;
 use Yii;
 use yii\web\NotFoundHttpException;
 
@@ -35,6 +36,18 @@ class AdminController extends Controller
     }
 
     /**
+     * The detail of a log in its expanded row of the table (`EmailLogTable::rowDetailUrl()`)
+     *
+     * @throws NotFoundHttpException
+     */
+    public function actionDetail($id)
+    {
+        return $this->renderAjaxContent(EmailLogDetail::widget(['log' => $this->findModel($id)]));
+    }
+
+    /**
+     * The stored content of an email (its HTML and plain text versions), from which it can be resent
+     *
      * @throws NotFoundHttpException
      */
     public function actionView($id)

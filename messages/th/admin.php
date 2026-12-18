@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'ทั้งหมด',
-  'All statuses' => 'สถานะทั้งหมด',
   'Email logs' => 'บันทึกอีเมล',
   'HTML' => 'เอชแอล',
   'Plain text' => 'ข้อความธรรมดา',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'การตั้งค่า',
   'The content of this email has not been stored.' => 'เนื้อหาของอีเมลนี้ไม่ได้ถูกบันทึกไว้',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'อีเมลนี้มีลิงก์ที่ถูกปกปิด ( {redacted} ) ซึ่งจะไม่สามารถใช้งานได้อีกต่อไป',
-  'View' => 'ดู',
+  'Content' => 'เนื้อหา',
+  'Not stored' => 'ไม่ได้จัดเก็บ',
+  'Period' => 'ช่วงเวลา',
+  'Preview' => 'ตัวอย่าง',
+  'Search' => 'ค้นหา',
+  'View email' => 'ดูอีเมล',
+  'links redacted' => 'ลิงก์ถูกซ่อนไว้',
+  '{count} email' => '{count} อีเมล',
+  '{count} emails' => '{count} อีเมล',
+  '{from}–{to} of {total} emails' => '{from}–{to} จากทั้งหมด {total} อีเมล',
 ];

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Visi',
-  'All statuses' => 'Visos būsenos',
   'Email logs' => 'El. pašto žurnalai',
   'HTML' => 'HTML',
   'Plain text' => 'Paprastas tekstas',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Nustatymai',
   'The content of this email has not been stored.' => 'Šio el. laiško turinys nebuvo išsaugotas.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Šiame el. laiške yra redaguotų nuorodų ( {redacted} ), kurios nebeveiks.',
-  'View' => 'Peržiūrėti',
+  'Content' => 'Turinys',
+  'Not stored' => 'Neišsaugota',
+  'Period' => 'Laikotarpis',
+  'Preview' => 'Peržiūra',
+  'Search' => 'Ieškoti',
+  'View email' => 'Rodyti el. paštą',
+  'links redacted' => 'nuorodos pašalintos',
+  '{count} email' => '{count} el. paštas',
+  '{count} emails' => '{count} el. paštai',
+  '{from}–{to} of {total} emails' => '{from}–{to} iš {total} el. paštų',
 ];

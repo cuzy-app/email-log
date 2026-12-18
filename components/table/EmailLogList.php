@@ -19,6 +19,7 @@ use humhub\components\listing\QueryListBuilder;
 use humhub\modules\emailLog\models\EmailLog;
 use Yii;
 use yii\db\ActiveQuery;
+use yii\db\Expression;
 
 /**
  * The email logs of the administration's table ({@see EmailLogTable}, `GET /api/v2/email-log/log`), narrowed by a
@@ -91,9 +92,10 @@ class EmailLogList extends FilterableList
      */
     protected function createBuilder(ListContext $context): ListBuilder
     {
-        // Without the bodies: the table only shows the header fields
+        // Without the bodies: the table only shows the header fields, and whether a content is stored ("View email")
         return new QueryListBuilder(EmailLog::find()
-            ->select(['email_log.id', 'email_log.created_at', 'email_log.user_id', 'email_log.email', 'email_log.recipient_type', 'email_log.subject', 'email_log.status', 'email_log.error'])
+            ->select(['email_log.id', 'email_log.created_at', 'email_log.user_id', 'email_log.email', 'email_log.recipient_type', 'email_log.subject', 'email_log.status', 'email_log.error',
+                'hasStoredContent' => new Expression("COALESCE(email_log.html_body, '') <> '' OR COALESCE(email_log.text_body, '') <> ''")])
             ->with('user.profile'));
     }
 

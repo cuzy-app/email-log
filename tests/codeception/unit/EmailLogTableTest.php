@@ -118,7 +118,8 @@ class EmailLogTableTest extends HumHubDbTestCase
         $this->assertSame('old@other.org (CC)', $row['cells']->email['text']);
         $this->assertSame('Old one', $row['cells']->email['subtitle']);
         $this->assertSame(EmailLog::STATUS_FAILED, $row['cells']->status[0]['value']);
-        $this->assertSame(['view'], array_column($row['actions'], 'id'));
+        $this->assertSame([], array_column($row['actions'], 'id'), '"View email" only for a stored content');
+        $this->assertStringContainsString('email-log%2Fadmin%2Fdetail', $row['detailUrl']);
 
         $recent = $this->index(['period' => date('Y-m-d', strtotime('-7 days')) . '..', 'q' => 'other.org']);
         $this->assertSame(1, $recent['total'], 'the 40 days old log is not in the last 7 days');

@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => '모두',
-  'All statuses' => '모든 상태',
   'Email logs' => '이메일 로그',
   'HTML' => 'HTML',
   'Plain text' => '일반 텍스트',
@@ -11,5 +9,14 @@ return [
   'Settings' => '설정',
   'The content of this email has not been stored.' => '이 이메일의 내용은 저장되지 않았습니다.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => '이 이메일에는 더 이상 작동하지 않는 링크( {redacted} )가 포함되어 있습니다.',
-  'View' => '보다',
+  'Content' => '내용',
+  'Not stored' => '저장되지 않음',
+  'Period' => '기간',
+  'Preview' => '미리보기',
+  'Search' => '검색',
+  'View email' => '이메일 보기',
+  'links redacted' => '링크 삭제됨',
+  '{count} email' => '이메일 {count}개',
+  '{count} emails' => '이메일 {count}개',
+  '{from}–{to} of {total} emails' => '전체 {total}개 중 {from}–{to}',
 ];

@@ -18,8 +18,9 @@ use Yii;
 
 /**
  * The email logs (Administration › Email log, `widgets\EmailLogTable`, rows from `GET /api/v2/email-log/log`):
- * the recipient with the subject, the user, the status (with the error as an optional column) and when sent, with
- * the details dialog (from which an email with a stored content can be resent).
+ * the recipient with the subject, the user, the status (with the error as an optional column) and when sent. A
+ * row expands to its detail (`widgets\EmailLogDetail`: a preview of the content, the stored versions, the error);
+ * "View email" opens the stored content in a dialog, from which the email can be resent.
  *
  * Created through the DI container, so a module may replace it or change columns and actions on
  * {@see self::EVENT_INIT}.
@@ -56,13 +57,22 @@ class EmailLogTable extends DataTable
         return [
             new RowAction(
                 'view',
-                Yii::t('EmailLogModule.admin', 'View'),
+                Yii::t('EmailLogModule.admin', 'View email'),
                 RowAction::KIND_MODAL,
                 static fn(EmailLog $log) => ['/email-log/admin/view', 'id' => $log->id],
                 icon: 'eye',
+                visible: static fn(EmailLog $log): bool => $log->hasContent(),
                 sortOrder: 100,
             ),
         ];
+    }
+
+    /**
+     * @inheritdoc
+     */
+    protected function rowDetailUrl($model): array|string|null
+    {
+        return ['/email-log/admin/detail', 'id' => $model->id];
     }
 
     /**

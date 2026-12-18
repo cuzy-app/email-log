@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Alle',
-  'All statuses' => 'Alle statusser',
   'Email logs' => 'E-mail-logfiler',
   'HTML' => 'HTML',
   'Plain text' => 'Almindelig tekst',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Indstillinger',
   'The content of this email has not been stored.' => 'Indholdet af denne e-mail er ikke blevet gemt.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Denne e-mail indeholder {redacted} links, der ikke længere vil virke.',
-  'View' => 'Udsigt',
+  'Content' => 'Indhold',
+  'Not stored' => 'Ikke gemt',
+  'Period' => 'Periode',
+  'Preview' => 'Forhåndsvisning',
+  'Search' => 'Søg',
+  'View email' => 'Vis e-mail',
+  'links redacted' => 'links skjult',
+  '{count} email' => '{count} e-mail',
+  '{count} emails' => '{count} e-mails',
+  '{from}–{to} of {total} emails' => '{from}–{to} af {total} e-mails',
 ];

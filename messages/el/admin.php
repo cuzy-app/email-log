@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Ολοι',
-  'All statuses' => 'Όλες οι καταστάσεις',
   'Email logs' => 'Αρχεία καταγραφής ηλεκτρονικού ταχυδρομείου',
   'HTML' => 'HTML',
   'Plain text' => 'Απλό κείμενο',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Ρυθμίσεις',
   'The content of this email has not been stored.' => 'Το περιεχόμενο αυτού του email δεν έχει αποθηκευτεί.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Αυτό το μήνυμα ηλεκτρονικού ταχυδρομείου περιέχει διαγραμμένους συνδέσμους ( {redacted} ) που δεν θα λειτουργούν πλέον.',
-  'View' => 'Θέα',
+  'Content' => 'Περιεχόμενο',
+  'Not stored' => 'Δεν αποθηκεύεται',
+  'Period' => 'Περίοδος',
+  'Preview' => 'Προεπισκόπηση',
+  'Search' => 'Αναζήτηση',
+  'View email' => 'Προβολή email',
+  'links redacted' => 'οι σύνδεσμοι αφαιρέθηκαν',
+  '{count} email' => '{count} email',
+  '{count} emails' => '{count} email',
+  '{from}–{to} of {total} emails' => '{from}–{to} από {total} email',
 ];

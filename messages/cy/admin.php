@@ -1,7 +1,5 @@
 <?php
 return [
-  'All' => 'Pawb',
-  'All statuses' => 'Pob statws',
   'Email logs' => 'Logiau e-bost',
   'HTML' => 'HTML',
   'Plain text' => 'Testun plaen',
@@ -11,5 +9,14 @@ return [
   'Settings' => 'Gosodiadau',
   'The content of this email has not been stored.' => 'Nid yw cynnwys yr e-bost hwn wedi\'i storio.',
   'This email contains redacted links ({redacted}) that will not work anymore.' => 'Mae\'r e-bost hwn yn cynnwys dolenni wedi\'u golygu ( {redacted} ) na fyddant yn gweithio mwyach.',
-  'View' => 'Gweld',
+  'Content' => 'Cynnwys',
+  'Not stored' => 'Heb ei gadw',
+  'Period' => 'Cyfnod',
+  'Preview' => 'Rhagolwg',
+  'Search' => 'Chwilio',
+  'View email' => 'Gweld yr e-bost',
+  'links redacted' => 'dolenni wedi\'u tynnu',
+  '{count} email' => '{count} e-bost',
+  '{count} emails' => '{count} e-byst',
+  '{from}–{to} of {total} emails' => '{from}–{to} o {total} e-byst',
 ];
