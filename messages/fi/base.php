@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonymisoitu (poistettu käyttäjä)',
   'Cancelled' => 'Peruutettu',
   'Date' => 'Päivämäärä',
   'Email Log' => 'Sähköpostiloki',

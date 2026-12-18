@@ -7,8 +7,10 @@ Duration: about 10 minutes for the full run; about 4 minutes for the **quick run
 
 ## Parameters
 
-- `ADMIN` = `cuzyapp@proton.me`, member of the "Administrator" group
-- `TEST1` = `test1.oven017@passinbox.com`, standard user
+- `ADMIN` = the email of an account in the "Administrator" group
+- `TEST1` = the email of a standard user
+
+Ask the user for these emails before starting (they are not written here, as this file is published with the module).
 
 ## Tests
 
@@ -27,7 +29,7 @@ Duration: about 10 minutes for the full run; about 4 minutes for the **quick run
   sorting by recipient, status and date works; the columns chooser offers the "Error" column.
 - Link: `HUMHUB/email-log/admin/index?status=failed` (the link of the "Email sending errors" notification) opens the
   table filtered on the failed emails.
-- Note: a search containing `@` now matches the beginning of the address only: searching `@passinbox.com` alone lists
+- Note: a search containing `@` now matches the beginning of the address only: searching `@` followed by the domain of `TEST1`'s email alone lists
   nothing. Report it as a question, not a bug.
 
 **T2. Email detail** — as `ADMIN`, one email of the list
@@ -41,11 +43,25 @@ Duration: about 10 minutes for the full run; about 4 minutes for the **quick run
   "Resend" asks for confirmation. An email whose content was not stored has no "View email" and its detail says
   "Not stored".
 
-**T3. Configuration** [quick] — as `ADMIN`, Administration > Modules > Email Log > Configure (`HUMHUB/email-log/config`)
+**T3. Accessibility of the email dialog** [quick] — as `ADMIN`, `HUMHUB/email-log/admin/index`
+- Covers: the HTML preview has a title.
+- Interaction: with the keyboard only (Tab, Enter, arrows), open "View email" from a row's ⋮ menu, switch between
+  its tabs and close the dialog.
+- Display: the preview frame of the HTML tab has a title (DevTools > Accessibility).
+
+**T4. Configuration** [quick] — as `ADMIN`, Administration > Modules > Email Log > Configure (`HUMHUB/email-log/config`)
 - Display: the page opens and every field is displayed correctly, with its hint.
 - Data: saving shows the success message and the new values are kept after a reload. Restore the original values.
 
-**T4. Purge** (human only: needs the daily cron)
+**T5. Anonymization of a deleted user's logs** — as `ADMIN`
+- Covers: when a user is deleted, their logs are kept but anonymized.
+- Setup: create a user `[TEST] Anonymized` (an email at a domain you control, or `anonymized@example.org`, which
+  HumHub sends to like any other address) and note it as created by you. Its welcome or password email is logged.
+- Data: delete the user (Administration > Users > gear button > "Delete"). In the email log, its emails are still
+  listed with the same date, subject and status, the address shows "Anonymized (deleted user)", no user is linked,
+  and the detail says the content has not been stored. Searching its former address lists nothing.
+
+**T6. Purge** (human only: needs the daily cron)
 - Covers: the daily purge now deletes the expired logs in chunks.
 - Data: after the daily cron, no log older than the configured retention is left, and emails sent during the purge
   are still logged.

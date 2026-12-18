@@ -3,13 +3,14 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
 use humhub\commands\CronController;
 use humhub\modules\admin\widgets\AdminMenu;
 use humhub\modules\emailLog\Events;
+use humhub\modules\user\models\User;
 use yii\mail\BaseMailer;
 
 return [
@@ -39,6 +40,11 @@ return [
             'class' => CronController::class,
             'event' => CronController::EVENT_ON_DAILY_RUN,
             'callback' => [Events::class, 'onCronDailyRun'],
+        ],
+        [
+            'class' => User::class,
+            'event' => User::EVENT_BEFORE_SOFT_DELETE,
+            'callback' => [Events::class, 'onUserBeforeSoftDelete'],
         ],
     ],
 ];

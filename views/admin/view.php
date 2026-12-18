@@ -2,7 +2,7 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
@@ -41,6 +41,7 @@ if ($model->html_body) {
             'srcdoc' => $model->html_body,
             'sandbox' => '',
             'referrerpolicy' => 'no-referrer',
+            'title' => Yii::t('EmailLogModule.admin', 'HTML content of the email'),
             'style' => 'width: 100%; height: 60vh; border: 1px solid var(--bs-border-color);',
         ]),
     ];

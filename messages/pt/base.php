@@ -21,4 +21,8 @@ return [
   'Unknown error (see the HumHub logs)' => 'Erro desconhecido (consulte os registros do HumHub)',
   'User' => 'Usuário',
   'Email' => 'E-mail',
+  'Anonymized (deleted user)' => 'Anonimizado (utilizador eliminado)',
+  'From' => 'De',
+  'Search' => 'Procurar',
+  'To' => 'Até',
 ];

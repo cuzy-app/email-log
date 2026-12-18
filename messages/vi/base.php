@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Đã ẩn danh (người dùng đã bị xóa)',
   'Cancelled' => 'Đã hủy',
   'Date' => 'Ngày',
   'Email Log' => 'Nhật ký email',

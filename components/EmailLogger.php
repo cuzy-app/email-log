@@ -3,14 +3,13 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
 namespace humhub\modules\emailLog\components;
 
 use humhub\components\mail\Mailer;
-use humhub\modules\emailLog\models\Configuration;
 use humhub\modules\emailLog\models\EmailLog;
 use humhub\modules\emailLog\Module;
 use humhub\modules\emailLog\notifications\EmailSendingFailed;
@@ -113,8 +112,8 @@ class EmailLogger
             return [];
         }
 
-        $configuration = Module::getInstance()->getConfiguration();
-        [$htmlBody, $textBody] = static::getContent($message, $configuration);
+        $module = Module::getInstance();
+        [$htmlBody, $textBody] = static::getContent($message, $module);
         $subject = mb_substr((string)$message->getSubject(), 0, 255);
 
         $userIds = User::find()
@@ -212,24 +211,23 @@ class EmailLogger
     /**
      * @return array [html body, text body]
      */
-    protected static function getContent(MessageInterface $message, Configuration $configuration): array
+    protected static function getContent(MessageInterface $message, Module $module): array
     {
         if (
-            $configuration->contentStorage === Configuration::CONTENT_STORAGE_NONE
+            $module->contentStorage === Module::CONTENT_STORAGE_NONE
             || !$message instanceof Message
         ) {
             return [null, null];
         }
 
-        $htmlBody = $configuration->contentStorage === Configuration::CONTENT_STORAGE_FULL
+        $htmlBody = $module->contentStorage === Module::CONTENT_STORAGE_FULL
             ? $message->getHtmlBody() ?: null
             : null;
         $textBody = $message->getTextBody() ?: null;
 
-        if ($configuration->redactTokens) {
-            $parameters = $configuration->getRedactedUrlParameterList();
-            $htmlBody = static::redact($htmlBody, $parameters);
-            $textBody = static::redact($textBody, $parameters);
+        if ($module->redactTokens) {
+            $htmlBody = static::redact($htmlBody, $module->redactedUrlParameters);
+            $textBody = static::redact($textBody, $module->redactedUrlParameters);
         }
 
         return [$htmlBody, $textBody];

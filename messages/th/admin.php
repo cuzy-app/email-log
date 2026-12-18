@@ -1,10 +1,13 @@
 <?php
 return [
   'Email logs' => 'บันทึกอีเมล',
+  'Filter by status' => 'กรองตามสถานะ',
   'HTML' => 'เอชแอล',
+  'HTML content of the email' => 'เนื้อหา HTML ของอีเมล',
   'Plain text' => 'ข้อความธรรมดา',
   'Resend' => 'ส่งใหม่',
   'Resend this email?' => 'ส่งอีเมลนี้อีกครั้งหรือไม่?',
+  'Search' => 'ค้นหา',
   'Search by email address, subject, user name or ID' => 'ค้นหาโดยใช้ที่อยู่อีเมล หัวข้อ ชื่อผู้ใช้ หรือรหัสประจำตัว',
   'Settings' => 'การตั้งค่า',
   'The content of this email has not been stored.' => 'เนื้อหาของอีเมลนี้ไม่ได้ถูกบันทึกไว้',

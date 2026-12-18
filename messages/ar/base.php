@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'مجهول الهوية (مستخدم محذوف)',
   'Cancelled' => 'تم الإلغاء',
   'Date' => 'تاريخ',
   'Email Log' => 'سجل البريد الإلكتروني',

@@ -3,7 +3,7 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
@@ -13,6 +13,7 @@ use humhub\helpers\ControllerHelper;
 use humhub\modules\admin\widgets\AdminMenu;
 use humhub\modules\emailLog\components\EmailLogger;
 use humhub\modules\emailLog\models\EmailLog;
+use humhub\modules\user\events\UserEvent;
 use humhub\widgets\menu\MenuLink;
 use Throwable;
 use Yii;
@@ -69,6 +70,18 @@ class Events
             if ($purgePeriod > 0) {
                 EmailLog::purgeOlderThan(date('Y-m-d H:i:s', strtotime('-' . $purgePeriod . ' days')));
             }
+        } catch (Throwable $e) {
+            Yii::error('Email Log module: ' . $e->getMessage(), 'email-log');
+        }
+    }
+
+    /**
+     * Called when a user is soft or hard deleted (a hard delete runs the soft delete first)
+     */
+    public static function onUserBeforeSoftDelete(UserEvent $event): void
+    {
+        try {
+            EmailLog::anonymizeUser($event->user);
         } catch (Throwable $e) {
             Yii::error('Email Log module: ' . $e->getMessage(), 'email-log');
         }

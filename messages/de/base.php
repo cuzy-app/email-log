@@ -1,6 +1,6 @@
 <?php
 return [
-  'Cancelled' => 'Abgesagt',
+  'Cancelled' => 'Abgebrochen',
   'Date' => 'Datum',
   'Email Log' => 'E-Mail-Protokoll',
   'Email address' => 'E-Mail-Adresse',
@@ -12,7 +12,7 @@ return [
   'Plain text content' => 'Klartextinhalt',
   'Recipient type' => 'Empfängertyp',
   'Status' => 'Status',
-  'Subject' => 'Thema',
+  'Subject' => 'Betreff',
   'Success' => 'Erfolg',
   'Suppressed' => 'Unterdrückt',
   'The email could not be resent. See the log for details.' => 'Die E-Mail konnte nicht erneut gesendet werden. Weitere Informationen finden Sie im Protokoll.',
@@ -21,4 +21,8 @@ return [
   'Unknown error (see the HumHub logs)' => 'Unbekannter Fehler (siehe die HumHub-Protokolle)',
   'User' => 'Benutzer',
   'Email' => 'E-Mail',
+  'Anonymized (deleted user)' => 'Anonymisiert (gelöschter Benutzer)',
+  'From' => 'Von',
+  'Search' => 'Suchen',
+  'To' => 'Bis',
 ];

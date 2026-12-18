@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonimizált (törölt felhasználó)',
   'Cancelled' => 'Lemondva',
   'Date' => 'Dátum',
   'Email Log' => 'E-mail napló',

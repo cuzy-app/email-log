@@ -21,4 +21,8 @@ return [
   'Unknown error (see the HumHub logs)' => 'Onbekende fout (zie de HumHub-logboeken)',
   'User' => 'Gebruiker',
   'Email' => 'E-mail',
+  'Anonymized (deleted user)' => 'Geanonimiseerd (verwijderde gebruiker)',
+  'From' => 'Van',
+  'Search' => 'Zoeken',
+  'To' => 'Tot',
 ];

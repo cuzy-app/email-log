@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonimizēts (dzēsts lietotājs)',
   'Cancelled' => 'Atcelts',
   'Date' => 'Datums',
   'Email Log' => 'E-pasta žurnāls',

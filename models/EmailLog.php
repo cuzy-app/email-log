@@ -3,7 +3,7 @@
 /**
  * Email Log
  * @link https://www.cuzy.app
- * @license https://www.cuzy.app/cuzy-license
+ * @license https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md
  * @author [Marc FARRE](https://marc.fun)
  */
 
@@ -14,6 +14,7 @@ use humhub\modules\user\models\User;
 use Yii;
 use yii\behaviors\AttributeTypecastBehavior;
 use yii\db\ActiveQuery;
+use yii\db\Expression;
 
 /**
  * @property int $id
@@ -41,6 +42,7 @@ class EmailLog extends ActiveRecord
     public const RECIPIENT_TYPE_BCC = 'bcc';
 
     public const REDACTED = '[REDACTED]';
+    public const ANONYMIZED = '[ANONYMIZED]';
 
     /**
      * @var bool|int|null whether a content is stored, when a query selects it instead of the bodies (the table's
@@ -76,6 +78,34 @@ class EmailLog extends ActiveRecord
         } while ($affected >= $chunkSize);
 
         return $deleted;
+    }
+
+    /**
+     * Anonymizes the logs of a deleted user: the email address (also in the error message), the user and the
+     * content are removed, while the date, subject and status are kept, so that the log of sent emails stays complete
+     * @return int number of anonymized logs
+     */
+    public static function anonymizeUser(User $user): int
+    {
+        $condition = ['user_id' => $user->id];
+        if ($user->email) {
+            $condition = ['or', $condition, ['email' => $user->email]];
+        }
+
+        $attributes = [
+            'user_id' => null,
+            'email' => self::ANONYMIZED,
+            'html_body' => null,
+            'text_body' => null,
+        ];
+        if ($user->email) {
+            $attributes['error'] = new Expression('REPLACE(error, :email, :anonymized)', [
+                ':email' => $user->email,
+                ':anonymized' => self::ANONYMIZED,
+            ]);
+        }
+
+        return static::updateAll($attributes, $condition);
     }
 
     /**
@@ -172,6 +202,11 @@ class EmailLog extends ActiveRecord
         }
 
         return (string)$this->html_body !== '' || (string)$this->text_body !== '';
+    }
+
+    public function isAnonymized(): bool
+    {
+        return $this->email === self::ANONYMIZED;
     }
 
     public function isRedacted(): bool

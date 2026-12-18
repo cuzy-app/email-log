@@ -12,7 +12,7 @@ return [
   'Plain text content' => 'Contenido de texto plano',
   'Recipient type' => 'Tipo de destinatario',
   'Status' => 'Estado',
-  'Subject' => 'Sujeto',
+  'Subject' => 'Asunto',
   'Success' => 'Éxito',
   'Suppressed' => 'Suprimido',
   'The email could not be resent. See the log for details.' => 'No se pudo reenviar el correo electrónico. Consulte el registro para obtener más detalles.',
@@ -21,4 +21,8 @@ return [
   'Unknown error (see the HumHub logs)' => 'Error desconocido (consulte los registros de HumHub).',
   'User' => 'Usuario',
   'Email' => 'Correo electrónico',
+  'Anonymized (deleted user)' => 'Anonimizado (usuario eliminado)',
+  'From' => 'Desde',
+  'Search' => 'Buscar',
+  'To' => 'Hasta',
 ];

@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'ปกปิดตัวตน (ผู้ใช้ถูกลบ)',
   'Cancelled' => 'ยกเลิก',
   'Date' => 'วันที่',
   'Email Log' => 'บันทึกอีเมล',

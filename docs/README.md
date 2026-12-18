@@ -2,18 +2,20 @@
 
 Logs all emails sent by HumHub (recipient, subject, content, status and error), with a searchable administration list, failure alerts and auto-purge.
 
-## Overview
+## Features
 
-- Every email sent by HumHub is logged, one row per recipient (To, Cc and Bcc): date, recipient user (if registered), email address, subject, content, status and error message
-- Statuses: success, failed, suppressed (demo addresses ignored by HumHub) and cancelled (sending vetoed by another module)
-- Administration list (system administrators only) with pagination, free text search, status and date range filters, and counters per status
-- Preview of the email (HTML and plain text) and resend option
-- Configurable content storage (full, plain text only, or no content) and redaction of security tokens (password recovery, registration, email change links, etc.) before storage
-- Error in the HumHub log (with recipient and subject) when an email cannot be sent
-- Notification to system administrators when an email cannot be sent (at most once per hour)
-- Automatic deletion of logs older than a configurable period
+- **Log of every email:** each email sent by HumHub is logged, one row per recipient (To, Cc and Bcc), with the date, the recipient user if registered, the address, the subject, the content, the status and the error message.
+- **Clear statuses:** success, failed, suppressed (demo addresses ignored by HumHub) and cancelled (sending stopped by another module).
+- **Searchable list:** an administration list for system administrators only, with free text search, status and date filters, and counters per status.
+- **Preview and resend (development and testing):** when email content storage is enabled in the file configuration, open the HTML and plain text versions of an email and send it again.
+- **Failure alerts:** an error in the HumHub log with the recipient and the subject, and a notification to the system administrators when an email cannot be sent (at most once per hour).
+- **Privacy by default:** no email content is stored (developers can enable it in the file configuration for testing), security tokens such as password recovery or registration links are hidden before storage, and logs are deleted after a configurable period (30 days by default).
 
 With [the "Analytics" module](https://marketplace.humhub.com/module/analytics/description), you also get statistics about the emails sent: a chart of emails sent and emails that could not be sent, per day, and the total numbers.
+
+## Personal data
+
+The logs contain the recipients' email addresses and, if enabled, the content of the emails. Only system administrators can see them. When a user is deleted, their logs are anonymized: the address and the content are removed, while the date, the subject and the status are kept, so the log of sent emails stays complete.
 
 ## Pricing
 
@@ -31,7 +33,7 @@ https://github.com/cuzy-app/email-log
 
 ## Licence
 
-[GNU AGPL](https://github.com/cuzy-app/clean-theme/blob/master/docs/LICENCE.md)
+[GNU AGPL](https://github.com/cuzy-app/email-log/blob/master/docs/LICENCE.md)
 
 ## Hosting
 

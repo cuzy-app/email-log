@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'ስም-አልባ (የተሰረዘ ተጠቃሚ)',
   'Cancelled' => 'ተሰርዟል',
   'Date' => 'ቀን',
   'Email Log' => 'የኢሜይል ምዝግብ ማስታወሻ',

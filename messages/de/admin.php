@@ -19,4 +19,9 @@ return [
   '{count} email' => '{count} E-Mail',
   '{count} emails' => '{count} E-Mails',
   '{from}–{to} of {total} emails' => '{from}–{to} von {total} E-Mails',
+  'All' => 'Alle',
+  'All statuses' => 'Alle Status',
+  'Filter by status' => 'Nach Status filtern',
+  'HTML content of the email' => 'HTML-Inhalt der E-Mail',
+  'View' => 'Ansehen',
 ];

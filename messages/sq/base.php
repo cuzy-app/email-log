@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'I anonimizuar (përdorues i fshirë)',
   'Cancelled' => 'Anuluar',
   'Date' => 'Data',
   'Email Log' => 'Regjistri i email-eve',

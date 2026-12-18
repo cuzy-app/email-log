@@ -1,5 +1,6 @@
 <?php
 return [
+  'Anonymized (deleted user)' => 'Anonimizzato (utente eliminato)',
   'Cancelled' => 'Annullato',
   'Date' => 'Data',
   'Email Log' => 'Registro email',
@@ -12,7 +13,7 @@ return [
   'Plain text content' => 'Contenuto in testo semplice',
   'Recipient type' => 'Tipo di destinatario',
   'Status' => 'Stato',
-  'Subject' => 'Soggetto',
+  'Subject' => 'Oggetto',
   'Success' => 'Successo',
   'Suppressed' => 'Soppresso',
   'The email could not be resent. See the log for details.' => 'Impossibile reinviare l\'e-mail. Consultare il registro per i dettagli.',
