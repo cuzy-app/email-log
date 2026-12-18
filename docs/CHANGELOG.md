@@ -11,9 +11,6 @@ Changelog
 - Fix: The "Email sending errors" notification class no longer depends on the logged-in user (it could be missing when the notification was delivered by a background job)
 - Chg: Badge columns of the data tables use `ColumnDefinition::TYPE_BADGE`, the new name of `TYPE_CHIP` (humhub/humhub#8880)
 - Enh: A cancelled email is a neutral badge, no longer a warning (humhub/humhub#8880)
-- Enh: The daily purge deletes the expired logs in chunks of 5,000 rows, so that a large purge does not lock the table while emails are being logged
-- Enh: Searching for an email address (or its beginning) uses the index on the email column instead of scanning every log, user and profile
-- Enh: Automated code refactoring for HumHub 1.19 using Rector
 
 1.1.0 (December 16, 2026)
 -------------------------
