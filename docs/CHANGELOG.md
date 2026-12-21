@@ -7,6 +7,7 @@ Changelog
 - Chg: The "Email sending errors" notification uses the notification system of HumHub 1.20 (the users' settings are kept); it is shown to the users who can manage the settings, and the web notifications can now be switched off too
 - Enh: Content card for the configuration
 - Chg: The log list is a HumHub 1.20 data table, loaded from the new endpoint `api/v2/email-log/log`: search (email address, subject, user name or ID), status and period filters (a "From" / "To" date range, either end open), with the number of emails per status above the table as links to the status filter, sorting, paging, rows expanding to the whole subject, a preview of the email, its stored versions and its error, "View email" in the row menu for its content and "Show error" for its error; the filters are kept in the page URL (date range filter: humhub/humhub#8834)
+- Enh: An expanded row shows the status, user and date when their columns are hidden; its status badge filters the list
 - Enh: Tabler icons
 - Fix: The "Email sending errors" notification class no longer depends on the logged-in user (it could be missing when the notification was delivered by a background job)
 - Chg: Badge columns of the data tables use `ColumnDefinition::TYPE_BADGE`, the new name of `TYPE_CHIP` (humhub/humhub#8880)

@@ -48,7 +48,7 @@ class EmailLogDetailTest extends HumHubDbTestCase
 
         $detail = new EmailLogDetail(['log' => $log]);
 
-        $this->assertSame(['subject', 'preview', 'content', 'error'], array_keys($detail->facts));
+        $this->assertSame(['subject', 'preview', 'content', 'status', 'user', 'createdAt', 'error'], array_keys($detail->facts));
         $this->assertSame('Sample subject', $detail->facts['subject']['value'], 'Whole: the table may cut it off');
         $this->assertTrue($detail->facts['subject']['wide']);
         $this->assertSame('Sample plain text with a link ' . EmailLog::REDACTED, $detail->facts['preview']['value'], 'The plain text, on one line');
@@ -58,6 +58,24 @@ class EmailLogDetailTest extends HumHubDbTestCase
         $this->assertTrue($detail->facts['error']['wide']);
         // Nothing else of the columns
         $this->assertStringNotContainsString('john@example.com', $detail->run());
+    }
+
+    public function testShowsTheStatusUserAndDateWhileTheirColumnsAreHidden(): void
+    {
+        $this->becomeUser('Admin');
+        $log = $this->log(['status' => EmailLog::STATUS_FAILED, 'user_id' => 1, 'error' => 'Sample SMTP error']);
+
+        // Their columns hidden: in a box "Sending" beside "Message", the status as a button setting the table's filter
+        $html = EmailLogDetail::widget(['log' => $log, 'columns' => ['email']]);
+        $this->assertMatchesRegularExpression('/>Message<\/h4>.*>Sending<\/h4>.*<dt>Status<\/dt>.*<dt>User<\/dt>.*<dt>Date<\/dt>.*<dt>Error<\/dt>/sU', $html);
+        $this->assertMatchesRegularExpression('/<button type="button" class="badge[^"]*" data-table-filter="status" data-table-filter-value="' . EmailLog::STATUS_FAILED . '"[^>]*aria-label="Filter by [^"]+"/', $html);
+
+        // Shown in the row: not repeated
+        $html = EmailLogDetail::widget(['log' => $log, 'columns' => ['email', 'user', 'status', 'createdAt']]);
+        $this->assertStringNotContainsString('<dt>Status</dt>', $html);
+        $this->assertStringNotContainsString('<dt>User</dt>', $html);
+        $this->assertStringNotContainsString('<dt>Date</dt>', $html);
+        $this->assertStringContainsString('<dt>Error</dt>', $html);
     }
 
     public function testPreviewFromTheHtmlWithoutItsStylesAndCut(): void

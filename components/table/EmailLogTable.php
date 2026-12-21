@@ -103,16 +103,26 @@ class EmailLogTable extends DataTable
                 'icon' => 'mail',
             ],
             'user' => $model->user ? ['text' => $model->user->displayName, 'title' => $model->user->username] : null,
-            'status' => [[
-                'text' => $model->getStatusLabel(),
-                'value' => $model->status,
-                'tone' => EmailLog::getStatusColors()[$model->status] ?? null,
-            ]],
+            'status' => [self::statusBadge($model)],
             'createdAt' => [
                 'value' => Yii::$app->formatter->asDatetime($model->created_at, 'php:c'),
                 'text' => Yii::$app->formatter->asDatetime($model->created_at, 'short'),
                 'title' => Yii::$app->formatter->asDatetime($model->created_at),
             ],
+        ];
+    }
+
+    /**
+     * The status of a log as a badge setting the table's `status` filter
+     *
+     * @internal also the badge of the status in the row detail ({@see \humhub\modules\emailLog\widgets\EmailLogDetail})
+     */
+    public static function statusBadge(EmailLog $log): array
+    {
+        return [
+            'text' => $log->getStatusLabel(),
+            'value' => $log->status,
+            'tone' => EmailLog::getStatusColors()[$log->status] ?? null,
         ];
     }
 

@@ -9,18 +9,19 @@
 
 namespace humhub\modules\emailLog\widgets;
 
+use humhub\modules\emailLog\components\table\EmailLogTable;
 use humhub\modules\emailLog\models\EmailLog;
 use humhub\widgets\DataTableRecordDetail;
 use Yii;
 
 /**
- * The detail of an email log in its expanded row of the email log table
- * ({@see \humhub\modules\emailLog\components\table\EmailLogTable}): what the columns don't show. The whole
- * subject (cut off in the table, where its tooltip shows on hover only), a preview of the content, which versions
- * of the content are stored, and the error. The content itself opens with
- * "View email" in the row menu.
+ * The detail of an email log in its expanded row of the email log table ({@see EmailLogTable}): what the columns
+ * don't show. The message: the whole subject (cut off in the table, where its tooltip shows on hover only), a preview
+ * of the content and which versions of it are stored (the content itself opens with "View email" in the row menu).
+ * The sending: the status, the user and the date while their columns are hidden, and the error.
  *
- * Facts are keyed `'subject'`, `'preview'`, `'content'` and `'error'`; modules change them on `EVENT_INIT`.
+ * Sections are keyed `'message'` and `'sending'`; facts `'subject'`, `'preview'`, `'content'`, `'status'`, `'user'`,
+ * `'createdAt'` and `'error'`; modules change them on `EVENT_INIT`.
  */
 class EmailLogDetail extends DataTableRecordDetail
 {
@@ -36,6 +37,10 @@ class EmailLogDetail extends DataTableRecordDetail
      */
     public function init()
     {
+        $this->sections = [
+            'message' => Yii::t('EmailLogModule.admin', 'Message'),
+            'sending' => Yii::t('EmailLogModule.admin', 'Sending'),
+        ];
         $this->facts = [
             // The table's subtitle, which may be cut off there (hover only): the keyboard reads it in full here
             'subject' => [
@@ -53,6 +58,20 @@ class EmailLogDetail extends DataTableRecordDetail
                 'value' => $this->contentValue(),
                 // One line with the others, not cut off beside them
                 'wide' => true,
+            ],
+            // Left out while their columns are shown; the status as the column's badge, setting its filter
+            'status' => [
+                'label' => Yii::t('EmailLogModule.base', 'Status'),
+                'badge' => EmailLogTable::statusBadge($this->log) + ['filter' => 'status'],
+                'section' => 'sending',
+            ],
+            'user' => [
+                'label' => Yii::t('EmailLogModule.base', 'User'),
+                'value' => (string)$this->log->user?->displayName,
+            ],
+            'createdAt' => [
+                'label' => Yii::t('EmailLogModule.base', 'Date'),
+                'value' => Yii::$app->formatter->asDatetime($this->log->created_at, 'short'),
             ],
             'error' => [
                 'label' => $this->log->getAttributeLabel('error'),
