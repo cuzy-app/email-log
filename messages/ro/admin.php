@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-mail',
     '{count} emails' => '{count} de e-mailuri',
     '{from}–{to} of {total} emails' => '{from}–{to} din {total} de e-mailuri',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Toate',
+    'Message' => 'Mesaj',
+    'Sending' => 'Se trimite',
+    'Show error' => 'Afișează eroarea',
 ];

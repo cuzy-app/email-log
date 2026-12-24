@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} el. paštas',
     '{count} emails' => '{count} el. paštai',
     '{from}–{to} of {total} emails' => '{from}–{to} iš {total} el. paštų',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Visi',
+    'Message' => 'Pranešimas',
+    'Sending' => 'Siunčiama',
+    'Show error' => 'Rodyti klaidą',
 ];

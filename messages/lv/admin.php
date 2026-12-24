@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-pasts',
     '{count} emails' => '{count} e-pasti',
     '{from}–{to} of {total} emails' => '{from}–{to} no {total} e-pastiem',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Visi',
+    'Message' => 'Ziņojums',
+    'Sending' => 'Sūta',
+    'Show error' => 'Rādīt kļūdu',
 ];

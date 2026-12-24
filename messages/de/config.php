@@ -3,7 +3,7 @@
 return [
     '0 to never delete logs.' => '0 bedeutet, dass Protokolle niemals gelöscht werden.',
     'Add an "Email log" entry in the Administration menu' => 'Fügen Sie im Administrationsmenü einen Eintrag „E-Mail-Protokoll“ hinzu.',
-    'Add an error in the HumHub log when an email cannot be sent' => 'Füge einen Fehler im HumHub-Protokoll hinzu, der auftritt, wenn eine E-Mail nicht gesendet werden kann.',
+    'Add an error in the HumHub log when an email cannot be sent' => 'Fehler im HumHub-Protokoll eintragen, wenn eine E-Mail nicht gesendet werden kann',
     'At most one notification per hour.' => 'Höchstens eine Benachrichtigung pro Stunde.',
     'Delete logs older than (days)' => 'Protokolle löschen, die älter als (Tage) sind',
     'Email logs' => 'E-Mail-Protokolle',

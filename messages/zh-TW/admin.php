@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} 封郵件',
     '{count} emails' => '{count} 封郵件',
     '{from}–{to} of {total} emails' => '{from}–{to}，共 {total} 封郵件',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => '全部',
+    'Message' => '訊息',
+    'Sending' => '傳送中',
+    'Show error' => '顯示錯誤',
 ];

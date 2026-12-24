@@ -22,8 +22,8 @@ return [
     '{count} email' => '이메일 {count}개',
     '{count} emails' => '이메일 {count}개',
     '{from}–{to} of {total} emails' => '전체 {total}개 중 {from}–{to}',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => '전체',
+    'Message' => '메시지',
+    'Sending' => '전송 중',
+    'Show error' => '오류 표시',
 ];

@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-bost',
     '{count} emails' => '{count} e-byst',
     '{from}–{to} of {total} emails' => '{from}–{to} o {total} e-byst',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Pob',
+    'Message' => 'Neges',
+    'Sending' => 'Yn anfon',
+    'Show error' => 'Dangos y gwall',
 ];

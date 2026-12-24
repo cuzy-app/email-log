@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} mezu elektroniko',
     '{count} emails' => '{count} mezu elektroniko',
     '{from}–{to} of {total} emails' => '{from}–{to} / {total} mezu elektroniko',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Denak',
+    'Message' => 'Mezua',
+    'Sending' => 'Bidalketa',
+    'Show error' => 'Erakutsi errorea',
 ];

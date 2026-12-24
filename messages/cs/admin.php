@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-mail',
     '{count} emails' => '{count} e-mailů',
     '{from}–{to} of {total} emails' => '{from}–{to} z {total} e-mailů',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Vše',
+    'Message' => 'Zpráva',
+    'Sending' => 'Odesílání',
+    'Show error' => 'Zobrazit chybu',
 ];

@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} ایمیل',
     '{count} emails' => '{count} ایمیل',
     '{from}–{to} of {total} emails' => '{from}–{to} از {total} ایمیل',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'همه',
+    'Message' => 'پیام',
+    'Sending' => 'در حال ارسال',
+    'Show error' => 'نمایش خطا',
 ];

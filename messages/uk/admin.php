@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} лист',
     '{count} emails' => '{count} листів',
     '{from}–{to} of {total} emails' => '{from}–{to} з {total} листів',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Усі',
+    'Message' => 'Повідомлення',
+    'Sending' => 'Надсилання',
+    'Show error' => 'Показати помилку',
 ];

@@ -23,7 +23,7 @@ return [
     '{count} email' => '{count} e-kiri',
     '{count} emails' => '{count} e-kirja',
     '{from}–{to} of {total} emails' => '{from}–{to} / {total} e-kirja',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'Message' => 'Sõnum',
+    'Sending' => 'Saatmine',
+    'Show error' => 'Kuva viga',
 ];

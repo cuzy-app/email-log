@@ -23,7 +23,7 @@ return [
     '{count} email' => '{count} email',
     '{count} emails' => '{count} email',
     '{from}–{to} of {total} emails' => '{from}–{to} di {total} email',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'Message' => 'Messaggio',
+    'Sending' => 'Invio',
+    'Show error' => 'Mostra errore',
 ];

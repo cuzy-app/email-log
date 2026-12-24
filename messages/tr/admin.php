@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-posta',
     '{count} emails' => '{count} e-posta',
     '{from}–{to} of {total} emails' => '{from}–{to} / {total} e-posta',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Tümü',
+    'Message' => 'Mesaj',
+    'Sending' => 'Gönderiliyor',
+    'Show error' => 'Hatayı göster',
 ];

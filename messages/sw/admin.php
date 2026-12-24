@@ -22,8 +22,8 @@ return [
     '{count} email' => 'barua pepe {count}',
     '{count} emails' => 'barua pepe {count}',
     '{from}–{to} of {total} emails' => '{from}–{to} kati ya barua pepe {total}',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Zote',
+    'Message' => 'Ujumbe',
+    'Sending' => 'Inatumwa',
+    'Show error' => 'Onyesha hitilafu',
 ];

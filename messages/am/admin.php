@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} ኢሜይል',
     '{count} emails' => '{count} ኢሜይሎች',
     '{from}–{to} of {total} emails' => '{from}–{to} ከ{total} ኢሜይሎች',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'ሁሉም',
+    'Message' => 'መልዕክት',
+    'Sending' => 'በመላክ ላይ',
+    'Show error' => 'ስህተቱን አሳይ',
 ];

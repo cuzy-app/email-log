@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} بريد إلكتروني',
     '{count} emails' => '{count} رسالة بريد إلكتروني',
     '{from}–{to} of {total} emails' => '{from}–{to} من أصل {total} رسالة بريد إلكتروني',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'الكل',
+    'Message' => 'الرسالة',
+    'Sending' => 'جارٍ الإرسال',
+    'Show error' => 'إظهار الخطأ',
 ];

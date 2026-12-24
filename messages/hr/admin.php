@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-pošta',
     '{count} emails' => '{count} e-pošte',
     '{from}–{to} of {total} emails' => '{from}–{to} od {total} e-pošte',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Sve',
+    'Message' => 'Poruka',
+    'Sending' => 'Slanje',
+    'Show error' => 'Prikaži pogrešku',
 ];

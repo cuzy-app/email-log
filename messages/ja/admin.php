@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} 件のメール',
     '{count} emails' => '{count} 件のメール',
     '{from}–{to} of {total} emails' => '{from}–{to} / 全 {total} 件のメール',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'すべて',
+    'Message' => 'メッセージ',
+    'Sending' => '送信中',
+    'Show error' => 'エラーを表示',
 ];

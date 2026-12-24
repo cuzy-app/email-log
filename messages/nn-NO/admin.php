@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-post',
     '{count} emails' => '{count} e-postar',
     '{from}–{to} of {total} emails' => '{from}–{to} av {total} e-postar',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Alle',
+    'Message' => 'Melding',
+    'Sending' => 'Sender',
+    'Show error' => 'Vis feil',
 ];

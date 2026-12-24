@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} ta elektron xat',
     '{count} emails' => '{count} ta elektron xat',
     '{from}–{to} of {total} emails' => '{from}–{to} / {total} ta elektron xat',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Barchasi',
+    'Message' => 'Xabar',
+    'Sending' => 'Yuborilmoqda',
+    'Show error' => 'Xatoni ko‘rsatish',
 ];

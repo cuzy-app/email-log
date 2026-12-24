@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} sähköposti',
     '{count} emails' => '{count} sähköpostia',
     '{from}–{to} of {total} emails' => '{from}–{to} / {total} sähköpostia',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Kaikki',
+    'Message' => 'Viesti',
+    'Sending' => 'Lähetetään',
+    'Show error' => 'Näytä virhe',
 ];

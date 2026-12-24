@@ -23,7 +23,7 @@ return [
     '{count} email' => '{count} postel',
     '{count} emails' => '{count} postel',
     '{from}–{to} of {total} emails' => '{from}–{to} eus {total} postel',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'Message' => 'Kemennadenn',
+    'Sending' => 'O kas',
+    'Show error' => 'Diskouez ar fazi',
 ];

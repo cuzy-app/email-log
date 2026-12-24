@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} email',
     '{count} emails' => '{count} email',
     '{from}–{to} of {total} emails' => '{from}–{to} trong tổng số {total} email',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Tất cả',
+    'Message' => 'Tin nhắn',
+    'Sending' => 'Đang gửi',
+    'Show error' => 'Hiển thị lỗi',
 ];

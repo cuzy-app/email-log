@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-mail',
     '{count} emails' => '{count} e-mail',
     '{from}–{to} of {total} emails' => '{from}–{to} / {total} e-mail',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Összes',
+    'Message' => 'Üzenet',
+    'Sending' => 'Küldés',
+    'Show error' => 'Hiba megjelenítése',
 ];

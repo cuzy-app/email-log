@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} อีเมล',
     '{count} emails' => '{count} อีเมล',
     '{from}–{to} of {total} emails' => '{from}–{to} จากทั้งหมด {total} อีเมล',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'ทั้งหมด',
+    'Message' => 'ข้อความ',
+    'Sending' => 'กำลังส่ง',
+    'Show error' => 'แสดงข้อผิดพลาด',
 ];

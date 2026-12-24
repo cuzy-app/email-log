@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} email',
     '{count} emails' => '{count} email-e',
     '{from}–{to} of {total} emails' => '{from}–{to} nga {total} email-e',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Të gjitha',
+    'Message' => 'Mesazhi',
+    'Sending' => 'Duke dërguar',
+    'Show error' => 'Shfaq gabimin',
 ];

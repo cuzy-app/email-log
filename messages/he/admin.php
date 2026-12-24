@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} דוא"ל',
     '{count} emails' => '{count} הודעות דוא"ל',
     '{from}–{to} of {total} emails' => '{from}–{to} מתוך {total} הודעות דוא"ל',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'הכול',
+    'Message' => 'הודעה',
+    'Sending' => 'בשליחה',
+    'Show error' => 'הצג שגיאה',
 ];

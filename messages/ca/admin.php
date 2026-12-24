@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} correu electrònic',
     '{count} emails' => '{count} correus electrònics',
     '{from}–{to} of {total} emails' => '{from}–{to} de {total} correus electrònics',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Tots',
+    'Message' => 'Missatge',
+    'Sending' => 'Enviant',
+    'Show error' => 'Mostra l\'error',
 ];

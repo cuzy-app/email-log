@@ -22,8 +22,8 @@ return [
     '{count} email' => '{count} e-postmeddelande',
     '{count} emails' => '{count} e-postmeddelanden',
     '{from}–{to} of {total} emails' => '{from}–{to} av {total} e-postmeddelanden',
-    'All' => '',
-    'Message' => '',
-    'Sending' => '',
-    'Show error' => '',
+    'All' => 'Alla',
+    'Message' => 'Meddelande',
+    'Sending' => 'Skickar',
+    'Show error' => 'Visa fel',
 ];
